@@ -1,0 +1,269 @@
+{
+  "overall": {
+    "total_isolates": 10000,
+    "mdr_count": 3876,
+    "mdr_percentage": 38.76,
+    "ci95_low_pct": 37.81,
+    "ci95_high_pct": 39.72
+  },
+  "age_summary": {
+    "mean": 41.29,
+    "std": 21.11,
+    "median": 42.0,
+    "iqr_q25": 27.0,
+    "iqr_q75": 56.0
+  },
+  "species_below_30_isolates": [
+    {
+      "bacterial_species": "Burkholderia cepacia complex",
+      "total_isolates": 23,
+      "mdr_percentage": 43.48
+    },
+    {
+      "bacterial_species": "Campylobacter species",
+      "total_isolates": 20,
+      "mdr_percentage": 25.0
+    },
+    {
+      "bacterial_species": "Aeromonas species",
+      "total_isolates": 18,
+      "mdr_percentage": 16.67
+    },
+    {
+      "bacterial_species": "Neisseria meningitidis",
+      "total_isolates": 11,
+      "mdr_percentage": 0.0
+    }
+  ],
+  "by_tier": [
+    {
+      "mdr_tier": "Tier 1 (Magiorakos)",
+      "total_isolates": 8337,
+      "mdr_count": 3529,
+      "non_mdr_count": 4808,
+      "mdr_proportion": 0.4233,
+      "mdr_percentage": 42.33,
+      "ci95_low_pct": 41.27,
+      "ci95_high_pct": 43.39
+    },
+    {
+      "mdr_tier": "Tier 3 (Operational MDR)",
+      "total_isolates": 1472,
+      "mdr_count": 338,
+      "non_mdr_count": 1134,
+      "mdr_proportion": 0.2296,
+      "mdr_percentage": 22.96,
+      "ci95_low_pct": 20.89,
+      "ci95_high_pct": 25.18
+    },
+    {
+      "mdr_tier": "Tier 2 (Typhoidal Salmonella)",
+      "total_isolates": 191,
+      "mdr_count": 9,
+      "non_mdr_count": 182,
+      "mdr_proportion": 0.0471,
+      "mdr_percentage": 4.71,
+      "ci95_low_pct": 2.5,
+      "ci95_high_pct": 8.71
+    }
+  ],
+  "by_broad_group": [
+    {
+      "species_group_broad": "Non-fermenting Gram-negative bacilli",
+      "total_isolates": 1850,
+      "mdr_count": 879,
+      "non_mdr_count": 971,
+      "mdr_proportion": 0.4751,
+      "mdr_percentage": 47.51,
+      "ci95_low_pct": 45.25,
+      "ci95_high_pct": 49.79
+    },
+    {
+      "species_group_broad": "Enterobacterales",
+      "total_isolates": 5129,
+      "mdr_count": 2132,
+      "non_mdr_count": 2997,
+      "mdr_proportion": 0.4157,
+      "mdr_percentage": 41.57,
+      "ci95_low_pct": 40.23,
+      "ci95_high_pct": 42.92
+    },
+    {
+      "species_group_broad": "Gram-positive bacteria",
+      "total_isolates": 2764,
+      "mdr_count": 821,
+      "non_mdr_count": 1943,
+      "mdr_proportion": 0.297,
+      "mdr_percentage": 29.7,
+      "ci95_low_pct": 28.03,
+      "ci95_high_pct": 31.43
+    },
+    {
+      "species_group_broad": "Other Gram-negative bacteria",
+      "total_isolates": 257,
+      "mdr_count": 44,
+      "non_mdr_count": 213,
+      "mdr_proportion": 0.1712,
+      "mdr_percentage": 17.12,
+      "ci95_low_pct": 13.01,
+      "ci95_high_pct": 22.2
+    }
+  ],
+  "by_setting": [
+    {
+      "patient_setting": "Inpatient (IPD)",
+      "total_isolates": 5992,
+      "mdr_count": 2712,
+      "non_mdr_count": 3280,
+      "mdr_proportion": 0.4526,
+      "mdr_percentage": 45.26,
+      "ci95_low_pct": 44.0,
+      "ci95_high_pct": 46.52
+    },
+    {
+      "patient_setting": "Outpatient (OPD)",
+      "total_isolates": 4008,
+      "mdr_count": 1164,
+      "non_mdr_count": 2844,
+      "mdr_proportion": 0.2904,
+      "mdr_percentage": 29.04,
+      "ci95_low_pct": 27.66,
+      "ci95_high_pct": 30.47
+    }
+  ],
+  "by_sex": [
+    {
+      "sex": "Other",
+      "total_isolates": 25,
+      "mdr_count": 11,
+      "non_mdr_count": 14,
+      "mdr_proportion": 0.44,
+      "mdr_percentage": 44.0,
+      "ci95_low_pct": 26.67,
+      "ci95_high_pct": 62.93
+    },
+    {
+      "sex": "Male",
+      "total_isolates": 4622,
+      "mdr_count": 1850,
+      "non_mdr_count": 2772,
+      "mdr_proportion": 0.4003,
+      "mdr_percentage": 40.03,
+      "ci95_low_pct": 38.62,
+      "ci95_high_pct": 41.45
+    },
+    {
+      "sex": "Female",
+      "total_isolates": 5353,
+      "mdr_count": 2015,
+      "non_mdr_count": 3338,
+      "mdr_proportion": 0.3764,
+      "mdr_percentage": 37.64,
+      "ci95_low_pct": 36.35,
+      "ci95_high_pct": 38.95
+    }
+  ],
+  "association_tests": [
+    {
+      "variable": "sex",
+      "test": "Chi-square",
+      "statistic": 6.2264,
+      "dof": 2,
+      "p_value": 0.04445745716070063,
+      "significant_p_lt_0_05": true,
+      "cramers_v": 0.025
+    },
+    {
+      "variable": "patient_setting",
+      "test": "Chi-square",
+      "statistic": 265.4499,
+      "dof": 1,
+      "p_value": 1.1133211193699143e-59,
+      "significant_p_lt_0_05": true,
+      "cramers_v": 0.1629
+    },
+    {
+      "variable": "clinical_department",
+      "test": "Chi-square",
+      "statistic": 285.037,
+      "dof": 12,
+      "p_value": 6.464941790375042e-54,
+      "significant_p_lt_0_05": true,
+      "cramers_v": 0.1688
+    },
+    {
+      "variable": "department_group",
+      "test": "Chi-square",
+      "statistic": 228.9695,
+      "dof": 6,
+      "p_value": 1.2704300029081269e-46,
+      "significant_p_lt_0_05": true,
+      "cramers_v": 0.1513
+    },
+    {
+      "variable": "specimen_type",
+      "test": "Chi-square",
+      "statistic": 352.6034,
+      "dof": 11,
+      "p_value": 6.817261279699962e-69,
+      "significant_p_lt_0_05": true,
+      "cramers_v": 0.1878
+    },
+    {
+      "variable": "specimen_group",
+      "test": "Chi-square",
+      "statistic": 341.9761,
+      "dof": 7,
+      "p_value": 6.427279422542024e-70,
+      "significant_p_lt_0_05": true,
+      "cramers_v": 0.1849
+    },
+    {
+      "variable": "bacterial_species",
+      "test": "Chi-square",
+      "statistic": 961.571,
+      "dof": 37,
+      "p_value": 9.376455537111769e-178,
+      "significant_p_lt_0_05": true,
+      "cramers_v": 0.3101
+    },
+    {
+      "variable": "species_group_broad",
+      "test": "Chi-square",
+      "statistic": 222.963,
+      "dof": 3,
+      "p_value": 4.593888537941801e-48,
+      "significant_p_lt_0_05": true,
+      "cramers_v": 0.1493
+    },
+    {
+      "variable": "mdr_tier",
+      "test": "Chi-square",
+      "statistic": 292.803,
+      "dof": 2,
+      "p_value": 2.6220443438418576e-64,
+      "significant_p_lt_0_05": true,
+      "cramers_v": 0.1711
+    },
+    {
+      "variable": "age_band",
+      "test": "Chi-square",
+      "statistic": 59.5559,
+      "dof": 6,
+      "p_value": 5.5398840669652265e-11,
+      "significant_p_lt_0_05": true,
+      "cramers_v": 0.0772
+    },
+    {
+      "variable": "age_decimal_years",
+      "test": "Mann-Whitney U",
+      "statistic": 12784541.5,
+      "dof": null,
+      "p_value": 7.267184328029627e-11,
+      "significant_p_lt_0_05": true,
+      "cramers_v": null,
+      "mdr_median_age": 44.0,
+      "non_mdr_median_age": 41.0
+    }
+  ]
+}

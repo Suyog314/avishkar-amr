@@ -1,0 +1,261 @@
+{
+  "project_name": "AVISHKAR 2026 AMR Prediction",
+  "model_version": "1.0.0",
+  "trained_at_utc": "2026-12-11T19:15:50.382040+00:00",
+  "selected_model_name": "Model B: Logistic Regression",
+  "selected_model_cv_roc_auc": 0.6995,
+  "selected_model_test_metrics": {
+    "n_samples": 2009,
+    "n_positive": 753,
+    "prevalence": 0.3748,
+    "threshold": 0.5,
+    "accuracy": 0.6675,
+    "precision_ppv": 0.5859,
+    "recall_sensitivity": 0.3851,
+    "specificity": 0.8368,
+    "npv": 0.6942,
+    "f1_score": 0.4647,
+    "roc_auc": 0.6955,
+    "pr_auc": 0.5695,
+    "brier_score": 0.2082,
+    "calibration_intercept": -0.104,
+    "calibration_slope": 0.9177,
+    "ece_10_bins": 0.0171,
+    "confusion_matrix": {
+      "tn": 1051,
+      "fp": 205,
+      "fn": 463,
+      "tp": 290
+    }
+  },
+  "selected_model_bootstrap_95ci": {
+    "bootstrap_iterations_valid": 1000,
+    "roc_auc_ci95": [
+      0.6725,
+      0.7172
+    ],
+    "brier_ci95": [
+      0.2009,
+      0.2157
+    ],
+    "delta_auroc_mean": 0.036,
+    "delta_auroc_ci95": [
+      0.0199,
+      0.0519
+    ],
+    "h1_accepted_lower_ci_gt_zero": true
+  },
+  "risk_band_thresholds": {
+    "low_risk_max_prob": 0.15,
+    "high_risk_min_prob": 0.605,
+    "target_npv": 0.9,
+    "target_ppv": 0.7
+  },
+  "risk_band_test_evaluation": [
+    {
+      "risk_band": "Lower estimated risk",
+      "n_isolates": 156,
+      "mdr_count": 13,
+      "observed_mdr_pct": 8.33,
+      "ci95_low_pct": 4.93,
+      "ci95_high_pct": 13.73
+    },
+    {
+      "risk_band": "Intermediate",
+      "n_isolates": 1584,
+      "mdr_count": 561,
+      "observed_mdr_pct": 35.42,
+      "ci95_low_pct": 33.1,
+      "ci95_high_pct": 37.8
+    },
+    {
+      "risk_band": "Higher estimated risk",
+      "n_isolates": 269,
+      "mdr_count": 179,
+      "observed_mdr_pct": 66.54,
+      "ci95_low_pct": 60.71,
+      "ci95_high_pct": 71.91
+    }
+  ],
+  "temporal_validation_2024_to_2025": {
+    "n_samples": 4979,
+    "n_positive": 1974,
+    "prevalence": 0.3965,
+    "threshold": 0.5,
+    "accuracy": 0.6614,
+    "precision_ppv": 0.6268,
+    "recall_sensitivity": 0.3607,
+    "specificity": 0.8589,
+    "npv": 0.6716,
+    "f1_score": 0.4579,
+    "roc_auc": 0.695,
+    "pr_auc": 0.5833,
+    "brier_score": 0.2132,
+    "calibration_intercept": 0.035,
+    "calibration_slope": 0.883,
+    "ece_10_bins": 0.0241,
+    "confusion_matrix": {
+      "tn": 2581,
+      "fp": 424,
+      "fn": 1262,
+      "tp": 712
+    },
+    "train_year": 2024,
+    "test_year": 2025,
+    "n_train_2024": 5021,
+    "n_test_2025": 4979
+  },
+  "subgroup_sensitivity": {
+    "by_tier": [
+      {
+        "subgroup": "Tier 1 only",
+        "n_isolates": 1675,
+        "mdr_count": 689,
+        "non_mdr_count": 986,
+        "roc_auc": 0.6626,
+        "brier_score": 0.223
+      },
+      {
+        "subgroup": "Tiers 1 + 2",
+        "n_isolates": 1722,
+        "mdr_count": 690,
+        "non_mdr_count": 1032,
+        "roc_auc": 0.6761,
+        "brier_score": 0.2179
+      },
+      {
+        "subgroup": "Tier 3 only (Operational MDR)",
+        "n_isolates": 287,
+        "mdr_count": 63,
+        "non_mdr_count": 224,
+        "roc_auc": 0.7472,
+        "brier_score": 0.15
+      }
+    ],
+    "by_broad_group": [
+      {
+        "subgroup": "Enterobacterales",
+        "n_isolates": 1015,
+        "mdr_count": 397,
+        "non_mdr_count": 618,
+        "roc_auc": 0.6614,
+        "brier_score": 0.2202
+      },
+      {
+        "subgroup": "Gram-positive bacteria",
+        "n_isolates": 556,
+        "mdr_count": 171,
+        "non_mdr_count": 385,
+        "roc_auc": 0.6677,
+        "brier_score": 0.1979
+      },
+      {
+        "subgroup": "Non-fermenting Gram-negative bacilli",
+        "n_isolates": 386,
+        "mdr_count": 181,
+        "non_mdr_count": 205,
+        "roc_auc": 0.7343,
+        "brier_score": 0.2086
+      },
+      {
+        "subgroup": "Other Gram-negative bacteria",
+        "n_isolates": 52,
+        "mdr_count": 4,
+        "non_mdr_count": 48,
+        "roc_auc": 0.6927,
+        "brier_score": 0.0793
+      }
+    ]
+  },
+  "data_period": "2024-01-01 to 2025-12-31",
+  "clsi_edition": "CLSI M100 (36th ed., 2026)",
+  "dataset_summary": {
+    "total_clean_isolates": 10000,
+    "development_isolates": 7991,
+    "test_isolates": 2009,
+    "development_patients": 7186,
+    "test_patients": 1801,
+    "cleaned_data_sha256": "e9bcd99c79c45607e216d2109673d1409896a3adf78faec290fe45b267e7d507"
+  },
+  "species_training_counts": {
+    "Escherichia coli": 1999,
+    "Klebsiella pneumoniae": 1014,
+    "Staphylococcus aureus": 1004,
+    "Pseudomonas aeruginosa": 682,
+    "Acinetobacter baumannii complex": 565,
+    "Coagulase-negative staphylococci": 366,
+    "Enterococcus faecalis": 277,
+    "Proteus mirabilis": 231,
+    "Enterobacter cloacae complex": 168,
+    "Citrobacter species": 128,
+    "Enterococcus faecium": 117,
+    "Salmonella Typhi": 116,
+    "Beta-haemolytic streptococci (Group A, B, C, G)": 112,
+    "Streptococcus pneumoniae": 105,
+    "Acinetobacter (other species)": 88,
+    "Klebsiella oxytoca": 85,
+    "Viridans group streptococci": 80,
+    "Proteus vulgaris": 79,
+    "Stenotrophomonas maltophilia": 74,
+    "Morganella morganii": 69,
+    "Other Gram-negative bacteria": 58,
+    "Other Gram-positive bacteria": 55,
+    "Enterococcus (other species)": 47,
+    "Salmonella (non-typhoidal)": 46,
+    "Haemophilus influenzae": 45,
+    "Corynebacterium species": 45,
+    "Other non-fermenting Gram-negative bacilli": 42,
+    "Shigella species": 42,
+    "Serratia marcescens": 39,
+    "Neisseria gonorrhoeae": 38,
+    "Other Enterobacterales": 38,
+    "Providencia species": 32,
+    "Salmonella Paratyphi A": 28,
+    "Vibrio cholerae": 27,
+    "Aeromonas species": 16,
+    "Campylobacter species": 15,
+    "Burkholderia cepacia complex": 13,
+    "Neisseria meningitidis": 6
+  },
+  "model_group_training_counts": {
+    "Escherichia coli": 1999,
+    "Klebsiella pneumoniae": 1014,
+    "Staphylococcus aureus": 1004,
+    "Pseudomonas aeruginosa": 682,
+    "Acinetobacter baumannii complex": 565,
+    "Coagulase-negative staphylococci": 366,
+    "Enterococcus faecalis": 277,
+    "Proteus mirabilis": 231,
+    "Enterobacter cloacae complex": 168,
+    "Citrobacter species": 128,
+    "Other Gram-negative bacteria": 122,
+    "Enterococcus faecium": 117,
+    "Salmonella Typhi": 116,
+    "Beta-haemolytic streptococci (Group A, B, C, G)": 112,
+    "Streptococcus pneumoniae": 105,
+    "Acinetobacter (other species)": 88,
+    "Klebsiella oxytoca": 85,
+    "Viridans group streptococci": 80,
+    "Proteus vulgaris": 79,
+    "Stenotrophomonas maltophilia": 74,
+    "Morganella morganii": 69,
+    "Other Enterobacterales": 66,
+    "Other Gram-positive bacteria": 55,
+    "Other non-fermenting Gram-negative bacilli": 55,
+    "Enterococcus (other species)": 47,
+    "Salmonella (non-typhoidal)": 46,
+    "Haemophilus influenzae": 45,
+    "Corynebacterium species": 45,
+    "Shigella species": 42,
+    "Serratia marcescens": 39,
+    "Neisseria gonorrhoeae": 38,
+    "Providencia species": 32
+  },
+  "min_species_isolates_threshold": 30,
+  "artifact_hashes": {
+    "mdr_best_model.joblib": "76a7ed611dee190bbd669b9e169bb763a23c5eaf9f6830182c33b30aca469916",
+    "model_a_organism_only.joblib": "73b1673c2774cfceb245419c56407e810ea608ae2ab3f154d1e4bd5145ba1f56",
+    "antibiotic_models.joblib": "4dadfeb9b8e50f8dc6b8efccf6966789ed6f20c32b70de0e2a49d8bd92ac6c5c"
+  },
+  "demonstration_disclaimer": "Model trained on synthetic demonstration dataset (mdr_synthetic_training_10000.csv) and CLSI breakpoints (clsi_zone_breakpoints.csv). Not for clinical decision-making until retrained and prospectively validated on IEC-approved hospital microbiology records."
+}

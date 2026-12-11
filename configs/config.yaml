@@ -1,0 +1,114 @@
+# AVISHKAR 2026 AMR Prediction Pipeline Configuration
+project:
+  name: "AVISHKAR 2026 AMR Prediction"
+  version: "1.0.0"
+  random_seed: 42
+  data_period: "2024-01-01 to 2025-12-31"
+  clsi_edition: "CLSI M100 (36th ed., 2026)"
+
+paths:
+  raw_data: "data/raw/mdr_synthetic_training_10000.csv"
+  cleaned_data: "data/processed/cleaned_isolates.csv"
+  derived_ast_data: "data/processed/derived_antibiotic_ast_panel.csv"
+  clsi_breakpoints: "data/reference/clsi_zone_breakpoints.csv"
+  antibiotic_classes: "data/reference/antibiotic_classes.csv"
+  species_taxonomy: "data/reference/species_taxonomy.csv"
+  artifacts_dir: "artifacts"
+  reports_dir: "reports"
+  figures_dir: "reports/figures"
+  metrics_dir: "reports/metrics"
+
+schema:
+  id_columns:
+    - "study_id"
+    - "patient_code"
+    - "admission_code"
+  group_column: "patient_code"
+  date_column: "sample_date"
+  target_column: "mdr_confirmed_by_ast"
+  positive_label: "Yes"
+  negative_label: "No"
+  practice_column: "practice_record"
+  include_practice_records: true   # True for synthetic demonstration; set False for real hospital studies
+  predictor_columns:
+    numeric:
+      - "age_decimal_years"
+    categorical:
+      - "sex"
+      - "clinical_department"
+      - "patient_setting"
+      - "specimen_type"
+      - "bacterial_species"
+    optional_date: "sample_date"
+
+validation_rules:
+  age_years_min: 0
+  age_years_max: 120
+  age_months_min: 0
+  age_months_max: 11
+  age_days_min: 0
+  age_days_max: 30
+  study_start_date: "2024-01-01"
+  study_end_date: "2025-12-31"
+  max_missing_predictor_fraction: 0.5
+  allowed_sex:
+    - "Female"
+    - "Male"
+    - "Other"
+  allowed_patient_setting:
+    - "Inpatient (IPD)"
+    - "Outpatient (OPD)"
+
+splitting:
+  test_size: 0.20
+  cv_folds: 5
+  temporal_train_year: 2024
+  temporal_test_year: 2025
+  bootstrap_iterations: 1000
+
+preprocessing:
+  min_species_isolates: 30          # CLSI M39 minimum for species-level reporting
+  use_grouped_departments: false    # Keep detailed 13 departments + engineer grouped department feature
+  use_grouped_specimens: false      # Keep detailed 12 specimens + engineer grouped specimen feature
+  use_temporal_features: true       # Month cyclical features (evaluated via CV)
+  imputation:
+    numeric_strategy: "median"
+    categorical_strategy: "most_frequent"
+
+models:
+  algorithms:
+    - "logistic_regression"
+    - "decision_tree"
+    - "random_forest"
+    - "hist_gradient_boosting"
+  # Optional libraries (used automatically if installed in future environments):
+  # - "xgboost"
+  # - "catboost"
+  tuning_scoring: "roc_auc"
+  calibrate_probabilities: true
+  calibration_method: "sigmoid"
+
+hyperparameter_grids:
+  logistic_regression:
+    C: [0.01, 0.1, 1.0, 10.0]
+  decision_tree:
+    max_depth: [3, 4, 5, 7, 10]
+    min_samples_leaf: [10, 20, 30, 40]
+  random_forest:
+    n_estimators: [300]
+    max_depth: [8, 12, 16, null]
+    min_samples_leaf: [5, 10, 20]
+  hist_gradient_boosting:
+    learning_rate: [0.03, 0.05, 0.1]
+    max_iter: [150, 250]
+    max_depth: [4, 6, 8]
+    min_samples_leaf: [20, 40]
+    l2_regularization: [0.1, 1.0]
+
+risk_bands:
+  low_risk_target_npv: 0.90
+  high_risk_target_ppv: 0.70
+
+antibiotic_prediction:
+  resistance_threshold: 0.50
+  derived_panel_seed: 42

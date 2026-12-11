@@ -1,0 +1,3735 @@
+[
+  {
+    "case_name": "High-risk ICU Respiratory Multi-Organism Case",
+    "result": {
+      "model_info": {
+        "model_name": "Model B: Logistic Regression",
+        "model_version": "1.0.0",
+        "data_period": "2024-01-01 to 2025-12-31",
+        "clsi_edition": "CLSI M100 (36th ed., 2026)",
+        "total_training_isolates": 10000,
+        "disclaimer": "Model trained on synthetic demonstration dataset (mdr_synthetic_training_10000.csv) and CLSI breakpoints (clsi_zone_breakpoints.csv). Not for clinical decision-making until retrained and prospectively validated on IEC-approved hospital microbiology records."
+      },
+      "patient_inputs": {
+        "selected_bacterial_species": [
+          "Acinetobacter baumannii complex",
+          "Klebsiella pneumoniae",
+          "Pseudomonas aeruginosa"
+        ],
+        "age_decimal_years": 68.0,
+        "sex": "Male",
+        "date_of_admission": "2025-09-14",
+        "address_locality_district": "Solapur, Maharashtra",
+        "clinical_department": "Intensive Care Unit (ICU)",
+        "specimen_type": "Sputum / Respiratory",
+        "patient_setting": "Inpatient (IPD)"
+      },
+      "predictions_by_species": [
+        {
+          "bacterial_species": "Acinetobacter baumannii complex",
+          "organism_metadata": {
+            "selected_species": "Acinetobacter baumannii complex",
+            "modeled_as": "Acinetobacter baumannii complex",
+            "limited_data": false,
+            "training_isolate_count": 565,
+            "mdr_tier": "Tier 1 (Magiorakos)",
+            "broad_group": "Non-fermenting Gram-negative bacilli"
+          },
+          "mdr_prediction": {
+            "mdr_probability": 0.8638,
+            "mdr_percentage": 86.38,
+            "predicted_mdr_status": "Yes",
+            "exploratory_risk_band": "Higher estimated risk"
+          },
+          "antibiotic_resistance_prediction": {
+            "antibiotics_predicted_resistant": [
+              {
+                "antibiotic": "Ciprofloxacin",
+                "generic_name": "Ciprofloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "resistance_probability": 0.8675,
+                "resistance_percentage": 86.75,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Ceftriaxone",
+                "generic_name": "Ceftriaxone",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "resistance_probability": 0.8558,
+                "resistance_percentage": 85.58,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Cefotaxime",
+                "generic_name": "Cefotaxime",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "resistance_probability": 0.8449,
+                "resistance_percentage": 84.49,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Ceftazidime",
+                "generic_name": "Ceftazidime",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "resistance_probability": 0.8444,
+                "resistance_percentage": 84.44,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Gentamicin",
+                "generic_name": "Gentamicin",
+                "antibiotic_class": "Aminoglycosides",
+                "resistance_probability": 0.8419,
+                "resistance_percentage": 84.19,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Levofloxacin",
+                "generic_name": "Levofloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "resistance_probability": 0.8384,
+                "resistance_percentage": 83.84,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Doxycycline",
+                "generic_name": "Doxycycline",
+                "antibiotic_class": "Tetracyclines",
+                "resistance_probability": 0.8345,
+                "resistance_percentage": 83.45,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Cefepime",
+                "generic_name": "Cefepime",
+                "antibiotic_class": "4th-Gen Cephalosporins",
+                "resistance_probability": 0.8312,
+                "resistance_percentage": 83.12,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Tobramycin",
+                "generic_name": "Tobramycin",
+                "antibiotic_class": "Aminoglycosides",
+                "resistance_probability": 0.8279,
+                "resistance_percentage": 82.79,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Co-trimoxazole",
+                "generic_name": "Trimethoprim + Sulfamethoxazole",
+                "antibiotic_class": "Folate Pathway Inhibitors",
+                "resistance_probability": 0.8272,
+                "resistance_percentage": 82.72,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Ampicillin-sulbactam",
+                "generic_name": "Ampicillin + Sulbactam",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "resistance_probability": 0.8242,
+                "resistance_percentage": 82.42,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Piperacillin-tazobactam",
+                "generic_name": "Piperacillin + Tazobactam",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "resistance_probability": 0.806,
+                "resistance_percentage": 80.6,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Tetracycline",
+                "generic_name": "Tetracycline",
+                "antibiotic_class": "Tetracyclines",
+                "resistance_probability": 0.8003,
+                "resistance_percentage": 80.03,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Imipenem",
+                "generic_name": "Imipenem",
+                "antibiotic_class": "Carbapenems",
+                "resistance_probability": 0.792,
+                "resistance_percentage": 79.2,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Minocycline",
+                "generic_name": "Minocycline",
+                "antibiotic_class": "Tetracyclines",
+                "resistance_probability": 0.7653,
+                "resistance_percentage": 76.53,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Amikacin",
+                "generic_name": "Amikacin",
+                "antibiotic_class": "Aminoglycosides",
+                "resistance_probability": 0.7651,
+                "resistance_percentage": 76.51,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Meropenem",
+                "generic_name": "Meropenem",
+                "antibiotic_class": "Carbapenems",
+                "resistance_probability": 0.7531,
+                "resistance_percentage": 75.31,
+                "predicted_status": "Resistant"
+              }
+            ],
+            "antibiotics_predicted_susceptible": [],
+            "antibiotics_predicted_not_useful": [
+              {
+                "antibiotic": "Ampicillin",
+                "generic_name": "Ampicillin",
+                "antibiotic_class": "Penicillins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Penicillin G",
+                "generic_name": "Benzylpenicillin (Penicillin G)",
+                "antibiotic_class": "Penicillins",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Amoxicillin-clavulanate",
+                "generic_name": "Amoxicillin + Clavulanic acid",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Cefazolin",
+                "generic_name": "Cefazolin",
+                "antibiotic_class": "1st-Gen Cephalosporins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Cefazolin (uncomplicated UTI)",
+                "generic_name": "Cefazolin",
+                "antibiotic_class": "1st-Gen Cephalosporins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Cefuroxime (parenteral)",
+                "generic_name": "Cefuroxime (Parenteral)",
+                "antibiotic_class": "2nd-Gen Cephalosporins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Cefuroxime (oral)",
+                "generic_name": "Cefuroxime (Oral)",
+                "antibiotic_class": "2nd-Gen Cephalosporins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Cefoxitin",
+                "generic_name": "Cefoxitin",
+                "antibiotic_class": "Cephamycins (2nd-Gen)",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Aztreonam",
+                "generic_name": "Aztreonam",
+                "antibiotic_class": "Monobactams",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Ertapenem",
+                "generic_name": "Ertapenem",
+                "antibiotic_class": "Carbapenems",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Norfloxacin",
+                "generic_name": "Norfloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Azithromycin",
+                "generic_name": "Azithromycin",
+                "antibiotic_class": "Macrolides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Erythromycin",
+                "generic_name": "Erythromycin",
+                "antibiotic_class": "Macrolides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Clindamycin",
+                "generic_name": "Clindamycin",
+                "antibiotic_class": "Lincosamides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Chloramphenicol",
+                "generic_name": "Chloramphenicol",
+                "antibiotic_class": "Phenicols",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Vancomycin",
+                "generic_name": "Vancomycin",
+                "antibiotic_class": "Glycopeptides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Teicoplanin",
+                "generic_name": "Teicoplanin",
+                "antibiotic_class": "Glycopeptides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Linezolid",
+                "generic_name": "Linezolid",
+                "antibiotic_class": "Oxazolidinones",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Rifampicin",
+                "generic_name": "Rifampicin",
+                "antibiotic_class": "Ansamycins",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Nitrofurantoin",
+                "generic_name": "Nitrofurantoin",
+                "antibiotic_class": "Nitrofurans",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Fosfomycin",
+                "generic_name": "Fosfomycin",
+                "antibiotic_class": "Phosphonic Acids",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Amikacin",
+                "generic_name": "Amikacin",
+                "antibiotic_class": "Aminoglycosides",
+                "reason": "Predicted resistant by ML pipeline (76.5% >= 50%)"
+              },
+              {
+                "antibiotic": "Gentamicin",
+                "generic_name": "Gentamicin",
+                "antibiotic_class": "Aminoglycosides",
+                "reason": "Predicted resistant by ML pipeline (84.2% >= 50%)"
+              },
+              {
+                "antibiotic": "Tobramycin",
+                "generic_name": "Tobramycin",
+                "antibiotic_class": "Aminoglycosides",
+                "reason": "Predicted resistant by ML pipeline (82.8% >= 50%)"
+              },
+              {
+                "antibiotic": "Ampicillin-sulbactam",
+                "generic_name": "Ampicillin + Sulbactam",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "reason": "Predicted resistant by ML pipeline (82.4% >= 50%)"
+              },
+              {
+                "antibiotic": "Piperacillin-tazobactam",
+                "generic_name": "Piperacillin + Tazobactam",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "reason": "Predicted resistant by ML pipeline (80.6% >= 50%)"
+              },
+              {
+                "antibiotic": "Cefotaxime",
+                "generic_name": "Cefotaxime",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "reason": "Predicted resistant by ML pipeline (84.5% >= 50%)"
+              },
+              {
+                "antibiotic": "Ceftazidime",
+                "generic_name": "Ceftazidime",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "reason": "Predicted resistant by ML pipeline (84.4% >= 50%)"
+              },
+              {
+                "antibiotic": "Ceftriaxone",
+                "generic_name": "Ceftriaxone",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "reason": "Predicted resistant by ML pipeline (85.6% >= 50%)"
+              },
+              {
+                "antibiotic": "Cefepime",
+                "generic_name": "Cefepime",
+                "antibiotic_class": "4th-Gen Cephalosporins",
+                "reason": "Predicted resistant by ML pipeline (83.1% >= 50%)"
+              },
+              {
+                "antibiotic": "Imipenem",
+                "generic_name": "Imipenem",
+                "antibiotic_class": "Carbapenems",
+                "reason": "Predicted resistant by ML pipeline (79.2% >= 50%)"
+              },
+              {
+                "antibiotic": "Meropenem",
+                "generic_name": "Meropenem",
+                "antibiotic_class": "Carbapenems",
+                "reason": "Predicted resistant by ML pipeline (75.3% >= 50%)"
+              },
+              {
+                "antibiotic": "Ciprofloxacin",
+                "generic_name": "Ciprofloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "reason": "Predicted resistant by ML pipeline (86.8% >= 50%)"
+              },
+              {
+                "antibiotic": "Levofloxacin",
+                "generic_name": "Levofloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "reason": "Predicted resistant by ML pipeline (83.8% >= 50%)"
+              },
+              {
+                "antibiotic": "Co-trimoxazole",
+                "generic_name": "Trimethoprim + Sulfamethoxazole",
+                "antibiotic_class": "Folate Pathway Inhibitors",
+                "reason": "Predicted resistant by ML pipeline (82.7% >= 50%)"
+              },
+              {
+                "antibiotic": "Doxycycline",
+                "generic_name": "Doxycycline",
+                "antibiotic_class": "Tetracyclines",
+                "reason": "Predicted resistant by ML pipeline (83.5% >= 50%)"
+              },
+              {
+                "antibiotic": "Minocycline",
+                "generic_name": "Minocycline",
+                "antibiotic_class": "Tetracyclines",
+                "reason": "Predicted resistant by ML pipeline (76.5% >= 50%)"
+              },
+              {
+                "antibiotic": "Tetracycline",
+                "generic_name": "Tetracycline",
+                "antibiotic_class": "Tetracyclines",
+                "reason": "Predicted resistant by ML pipeline (80.0% >= 50%)"
+              }
+            ],
+            "antibiotics_grouped_by_class": [
+              {
+                "antibiotic_class": "Fluoroquinolones",
+                "mean_resistance_percentage": 85.3,
+                "max_resistance_percentage": 86.75,
+                "predicted_resistant_count": 2,
+                "applicable_antibiotics_count": 2,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Ciprofloxacin",
+                    "generic_name": "Ciprofloxacin",
+                    "antibiotic_class": "Fluoroquinolones",
+                    "resistance_probability": 0.8675,
+                    "resistance_percentage": 86.75,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Levofloxacin",
+                    "generic_name": "Levofloxacin",
+                    "antibiotic_class": "Fluoroquinolones",
+                    "resistance_probability": 0.8384,
+                    "resistance_percentage": 83.84,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "mean_resistance_percentage": 84.84,
+                "max_resistance_percentage": 85.58,
+                "predicted_resistant_count": 3,
+                "applicable_antibiotics_count": 3,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Ceftriaxone",
+                    "generic_name": "Ceftriaxone",
+                    "antibiotic_class": "3rd-Gen Cephalosporins",
+                    "resistance_probability": 0.8558,
+                    "resistance_percentage": 85.58,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Cefotaxime",
+                    "generic_name": "Cefotaxime",
+                    "antibiotic_class": "3rd-Gen Cephalosporins",
+                    "resistance_probability": 0.8449,
+                    "resistance_percentage": 84.49,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Ceftazidime",
+                    "generic_name": "Ceftazidime",
+                    "antibiotic_class": "3rd-Gen Cephalosporins",
+                    "resistance_probability": 0.8444,
+                    "resistance_percentage": 84.44,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "4th-Gen Cephalosporins",
+                "mean_resistance_percentage": 83.12,
+                "max_resistance_percentage": 83.12,
+                "predicted_resistant_count": 1,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Cefepime",
+                    "generic_name": "Cefepime",
+                    "antibiotic_class": "4th-Gen Cephalosporins",
+                    "resistance_probability": 0.8312,
+                    "resistance_percentage": 83.12,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Folate Pathway Inhibitors",
+                "mean_resistance_percentage": 82.72,
+                "max_resistance_percentage": 82.72,
+                "predicted_resistant_count": 1,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Co-trimoxazole",
+                    "generic_name": "Trimethoprim + Sulfamethoxazole",
+                    "antibiotic_class": "Folate Pathway Inhibitors",
+                    "resistance_probability": 0.8272,
+                    "resistance_percentage": 82.72,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "mean_resistance_percentage": 81.51,
+                "max_resistance_percentage": 82.42,
+                "predicted_resistant_count": 2,
+                "applicable_antibiotics_count": 2,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Ampicillin-sulbactam",
+                    "generic_name": "Ampicillin + Sulbactam",
+                    "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                    "resistance_probability": 0.8242,
+                    "resistance_percentage": 82.42,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Piperacillin-tazobactam",
+                    "generic_name": "Piperacillin + Tazobactam",
+                    "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                    "resistance_probability": 0.806,
+                    "resistance_percentage": 80.6,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Aminoglycosides",
+                "mean_resistance_percentage": 81.16,
+                "max_resistance_percentage": 84.19,
+                "predicted_resistant_count": 3,
+                "applicable_antibiotics_count": 3,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Gentamicin",
+                    "generic_name": "Gentamicin",
+                    "antibiotic_class": "Aminoglycosides",
+                    "resistance_probability": 0.8419,
+                    "resistance_percentage": 84.19,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Tobramycin",
+                    "generic_name": "Tobramycin",
+                    "antibiotic_class": "Aminoglycosides",
+                    "resistance_probability": 0.8279,
+                    "resistance_percentage": 82.79,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Amikacin",
+                    "generic_name": "Amikacin",
+                    "antibiotic_class": "Aminoglycosides",
+                    "resistance_probability": 0.7651,
+                    "resistance_percentage": 76.51,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Tetracyclines",
+                "mean_resistance_percentage": 80.0,
+                "max_resistance_percentage": 83.45,
+                "predicted_resistant_count": 3,
+                "applicable_antibiotics_count": 3,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Doxycycline",
+                    "generic_name": "Doxycycline",
+                    "antibiotic_class": "Tetracyclines",
+                    "resistance_probability": 0.8345,
+                    "resistance_percentage": 83.45,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Tetracycline",
+                    "generic_name": "Tetracycline",
+                    "antibiotic_class": "Tetracyclines",
+                    "resistance_probability": 0.8003,
+                    "resistance_percentage": 80.03,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Minocycline",
+                    "generic_name": "Minocycline",
+                    "antibiotic_class": "Tetracyclines",
+                    "resistance_probability": 0.7653,
+                    "resistance_percentage": 76.53,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Carbapenems",
+                "mean_resistance_percentage": 77.25,
+                "max_resistance_percentage": 79.2,
+                "predicted_resistant_count": 2,
+                "applicable_antibiotics_count": 2,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Imipenem",
+                    "generic_name": "Imipenem",
+                    "antibiotic_class": "Carbapenems",
+                    "resistance_probability": 0.792,
+                    "resistance_percentage": 79.2,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Meropenem",
+                    "generic_name": "Meropenem",
+                    "antibiotic_class": "Carbapenems",
+                    "resistance_probability": 0.7531,
+                    "resistance_percentage": 75.31,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              }
+            ]
+          },
+          "class_wise_resistance_percentage": [
+            {
+              "antibiotic_class": "Fluoroquinolones",
+              "resistance_percentage": 85.3,
+              "predicted_resistant_count": 2,
+              "applicable_antibiotics_count": 2
+            },
+            {
+              "antibiotic_class": "3rd-Gen Cephalosporins",
+              "resistance_percentage": 84.84,
+              "predicted_resistant_count": 3,
+              "applicable_antibiotics_count": 3
+            },
+            {
+              "antibiotic_class": "4th-Gen Cephalosporins",
+              "resistance_percentage": 83.12,
+              "predicted_resistant_count": 1,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Folate Pathway Inhibitors",
+              "resistance_percentage": 82.72,
+              "predicted_resistant_count": 1,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+              "resistance_percentage": 81.51,
+              "predicted_resistant_count": 2,
+              "applicable_antibiotics_count": 2
+            },
+            {
+              "antibiotic_class": "Aminoglycosides",
+              "resistance_percentage": 81.16,
+              "predicted_resistant_count": 3,
+              "applicable_antibiotics_count": 3
+            },
+            {
+              "antibiotic_class": "Tetracyclines",
+              "resistance_percentage": 80.0,
+              "predicted_resistant_count": 3,
+              "applicable_antibiotics_count": 3
+            },
+            {
+              "antibiotic_class": "Carbapenems",
+              "resistance_percentage": 77.25,
+              "predicted_resistant_count": 2,
+              "applicable_antibiotics_count": 2
+            }
+          ],
+          "context": {
+            "address_locality_district": "Solapur, Maharashtra",
+            "date_of_admission": "2025-09-14"
+          }
+        },
+        {
+          "bacterial_species": "Klebsiella pneumoniae",
+          "organism_metadata": {
+            "selected_species": "Klebsiella pneumoniae",
+            "modeled_as": "Klebsiella pneumoniae",
+            "limited_data": false,
+            "training_isolate_count": 1014,
+            "mdr_tier": "Tier 1 (Magiorakos)",
+            "broad_group": "Enterobacterales"
+          },
+          "mdr_prediction": {
+            "mdr_probability": 0.7748,
+            "mdr_percentage": 77.48,
+            "predicted_mdr_status": "Yes",
+            "exploratory_risk_band": "Higher estimated risk"
+          },
+          "antibiotic_resistance_prediction": {
+            "antibiotics_predicted_resistant": [
+              {
+                "antibiotic": "Cefazolin",
+                "generic_name": "Cefazolin",
+                "antibiotic_class": "1st-Gen Cephalosporins",
+                "resistance_probability": 0.7686,
+                "resistance_percentage": 76.86,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Cefuroxime (oral)",
+                "generic_name": "Cefuroxime (Oral)",
+                "antibiotic_class": "2nd-Gen Cephalosporins",
+                "resistance_probability": 0.7654,
+                "resistance_percentage": 76.54,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Ciprofloxacin",
+                "generic_name": "Ciprofloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "resistance_probability": 0.7653,
+                "resistance_percentage": 76.53,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Ceftazidime",
+                "generic_name": "Ceftazidime",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "resistance_probability": 0.7634,
+                "resistance_percentage": 76.34,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Ceftriaxone",
+                "generic_name": "Ceftriaxone",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "resistance_probability": 0.7633,
+                "resistance_percentage": 76.33,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Levofloxacin",
+                "generic_name": "Levofloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "resistance_probability": 0.7582,
+                "resistance_percentage": 75.82,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Co-trimoxazole",
+                "generic_name": "Trimethoprim + Sulfamethoxazole",
+                "antibiotic_class": "Folate Pathway Inhibitors",
+                "resistance_probability": 0.7569,
+                "resistance_percentage": 75.69,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Cefotaxime",
+                "generic_name": "Cefotaxime",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "resistance_probability": 0.7566,
+                "resistance_percentage": 75.66,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Amoxicillin-clavulanate",
+                "generic_name": "Amoxicillin + Clavulanic acid",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "resistance_probability": 0.7543,
+                "resistance_percentage": 75.43,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Gentamicin",
+                "generic_name": "Gentamicin",
+                "antibiotic_class": "Aminoglycosides",
+                "resistance_probability": 0.7511,
+                "resistance_percentage": 75.11,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Cefuroxime (parenteral)",
+                "generic_name": "Cefuroxime (Parenteral)",
+                "antibiotic_class": "2nd-Gen Cephalosporins",
+                "resistance_probability": 0.7475,
+                "resistance_percentage": 74.75,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Doxycycline",
+                "generic_name": "Doxycycline",
+                "antibiotic_class": "Tetracyclines",
+                "resistance_probability": 0.7423,
+                "resistance_percentage": 74.23,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Cefepime",
+                "generic_name": "Cefepime",
+                "antibiotic_class": "4th-Gen Cephalosporins",
+                "resistance_probability": 0.7383,
+                "resistance_percentage": 73.83,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Cefoxitin",
+                "generic_name": "Cefoxitin",
+                "antibiotic_class": "Cephamycins (2nd-Gen)",
+                "resistance_probability": 0.7345,
+                "resistance_percentage": 73.45,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Aztreonam",
+                "generic_name": "Aztreonam",
+                "antibiotic_class": "Monobactams",
+                "resistance_probability": 0.728,
+                "resistance_percentage": 72.8,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Tobramycin",
+                "generic_name": "Tobramycin",
+                "antibiotic_class": "Aminoglycosides",
+                "resistance_probability": 0.7253,
+                "resistance_percentage": 72.53,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Ampicillin-sulbactam",
+                "generic_name": "Ampicillin + Sulbactam",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "resistance_probability": 0.7178,
+                "resistance_percentage": 71.78,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Imipenem",
+                "generic_name": "Imipenem",
+                "antibiotic_class": "Carbapenems",
+                "resistance_probability": 0.7121,
+                "resistance_percentage": 71.21,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Piperacillin-tazobactam",
+                "generic_name": "Piperacillin + Tazobactam",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "resistance_probability": 0.7059,
+                "resistance_percentage": 70.59,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Chloramphenicol",
+                "generic_name": "Chloramphenicol",
+                "antibiotic_class": "Phenicols",
+                "resistance_probability": 0.7029,
+                "resistance_percentage": 70.29,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Tetracycline",
+                "generic_name": "Tetracycline",
+                "antibiotic_class": "Tetracyclines",
+                "resistance_probability": 0.6875,
+                "resistance_percentage": 68.75,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Minocycline",
+                "generic_name": "Minocycline",
+                "antibiotic_class": "Tetracyclines",
+                "resistance_probability": 0.6648,
+                "resistance_percentage": 66.48,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Amikacin",
+                "generic_name": "Amikacin",
+                "antibiotic_class": "Aminoglycosides",
+                "resistance_probability": 0.661,
+                "resistance_percentage": 66.1,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Ertapenem",
+                "generic_name": "Ertapenem",
+                "antibiotic_class": "Carbapenems",
+                "resistance_probability": 0.659,
+                "resistance_percentage": 65.9,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Meropenem",
+                "generic_name": "Meropenem",
+                "antibiotic_class": "Carbapenems",
+                "resistance_probability": 0.6448,
+                "resistance_percentage": 64.48,
+                "predicted_status": "Resistant"
+              }
+            ],
+            "antibiotics_predicted_susceptible": [],
+            "antibiotics_predicted_not_useful": [
+              {
+                "antibiotic": "Ampicillin",
+                "generic_name": "Ampicillin",
+                "antibiotic_class": "Penicillins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Penicillin G",
+                "generic_name": "Benzylpenicillin (Penicillin G)",
+                "antibiotic_class": "Penicillins",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Cefazolin (uncomplicated UTI)",
+                "generic_name": "Cefazolin",
+                "antibiotic_class": "1st-Gen Cephalosporins",
+                "reason": "CLSI urinary-only agent (not useful for non-urine specimen)"
+              },
+              {
+                "antibiotic": "Norfloxacin",
+                "generic_name": "Norfloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "reason": "CLSI urinary-only agent (not useful for non-urine specimen)"
+              },
+              {
+                "antibiotic": "Azithromycin",
+                "generic_name": "Azithromycin",
+                "antibiotic_class": "Macrolides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Erythromycin",
+                "generic_name": "Erythromycin",
+                "antibiotic_class": "Macrolides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Clindamycin",
+                "generic_name": "Clindamycin",
+                "antibiotic_class": "Lincosamides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Vancomycin",
+                "generic_name": "Vancomycin",
+                "antibiotic_class": "Glycopeptides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Teicoplanin",
+                "generic_name": "Teicoplanin",
+                "antibiotic_class": "Glycopeptides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Linezolid",
+                "generic_name": "Linezolid",
+                "antibiotic_class": "Oxazolidinones",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Rifampicin",
+                "generic_name": "Rifampicin",
+                "antibiotic_class": "Ansamycins",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Nitrofurantoin",
+                "generic_name": "Nitrofurantoin",
+                "antibiotic_class": "Nitrofurans",
+                "reason": "CLSI urinary-only agent (not useful for non-urine specimen)"
+              },
+              {
+                "antibiotic": "Fosfomycin",
+                "generic_name": "Fosfomycin",
+                "antibiotic_class": "Phosphonic Acids",
+                "reason": "CLSI urinary-only agent (not useful for non-urine specimen)"
+              },
+              {
+                "antibiotic": "Amikacin",
+                "generic_name": "Amikacin",
+                "antibiotic_class": "Aminoglycosides",
+                "reason": "Predicted resistant by ML pipeline (66.1% >= 50%)"
+              },
+              {
+                "antibiotic": "Gentamicin",
+                "generic_name": "Gentamicin",
+                "antibiotic_class": "Aminoglycosides",
+                "reason": "Predicted resistant by ML pipeline (75.1% >= 50%)"
+              },
+              {
+                "antibiotic": "Tobramycin",
+                "generic_name": "Tobramycin",
+                "antibiotic_class": "Aminoglycosides",
+                "reason": "Predicted resistant by ML pipeline (72.5% >= 50%)"
+              },
+              {
+                "antibiotic": "Amoxicillin-clavulanate",
+                "generic_name": "Amoxicillin + Clavulanic acid",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "reason": "Predicted resistant by ML pipeline (75.4% >= 50%)"
+              },
+              {
+                "antibiotic": "Ampicillin-sulbactam",
+                "generic_name": "Ampicillin + Sulbactam",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "reason": "Predicted resistant by ML pipeline (71.8% >= 50%)"
+              },
+              {
+                "antibiotic": "Piperacillin-tazobactam",
+                "generic_name": "Piperacillin + Tazobactam",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "reason": "Predicted resistant by ML pipeline (70.6% >= 50%)"
+              },
+              {
+                "antibiotic": "Cefazolin",
+                "generic_name": "Cefazolin",
+                "antibiotic_class": "1st-Gen Cephalosporins",
+                "reason": "Predicted resistant by ML pipeline (76.9% >= 50%)"
+              },
+              {
+                "antibiotic": "Cefuroxime (parenteral)",
+                "generic_name": "Cefuroxime (Parenteral)",
+                "antibiotic_class": "2nd-Gen Cephalosporins",
+                "reason": "Predicted resistant by ML pipeline (74.8% >= 50%)"
+              },
+              {
+                "antibiotic": "Cefuroxime (oral)",
+                "generic_name": "Cefuroxime (Oral)",
+                "antibiotic_class": "2nd-Gen Cephalosporins",
+                "reason": "Predicted resistant by ML pipeline (76.5% >= 50%)"
+              },
+              {
+                "antibiotic": "Cefoxitin",
+                "generic_name": "Cefoxitin",
+                "antibiotic_class": "Cephamycins (2nd-Gen)",
+                "reason": "Predicted resistant by ML pipeline (73.5% >= 50%)"
+              },
+              {
+                "antibiotic": "Cefotaxime",
+                "generic_name": "Cefotaxime",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "reason": "Predicted resistant by ML pipeline (75.7% >= 50%)"
+              },
+              {
+                "antibiotic": "Ceftazidime",
+                "generic_name": "Ceftazidime",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "reason": "Predicted resistant by ML pipeline (76.3% >= 50%)"
+              },
+              {
+                "antibiotic": "Ceftriaxone",
+                "generic_name": "Ceftriaxone",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "reason": "Predicted resistant by ML pipeline (76.3% >= 50%)"
+              },
+              {
+                "antibiotic": "Cefepime",
+                "generic_name": "Cefepime",
+                "antibiotic_class": "4th-Gen Cephalosporins",
+                "reason": "Predicted resistant by ML pipeline (73.8% >= 50%)"
+              },
+              {
+                "antibiotic": "Aztreonam",
+                "generic_name": "Aztreonam",
+                "antibiotic_class": "Monobactams",
+                "reason": "Predicted resistant by ML pipeline (72.8% >= 50%)"
+              },
+              {
+                "antibiotic": "Ertapenem",
+                "generic_name": "Ertapenem",
+                "antibiotic_class": "Carbapenems",
+                "reason": "Predicted resistant by ML pipeline (65.9% >= 50%)"
+              },
+              {
+                "antibiotic": "Imipenem",
+                "generic_name": "Imipenem",
+                "antibiotic_class": "Carbapenems",
+                "reason": "Predicted resistant by ML pipeline (71.2% >= 50%)"
+              },
+              {
+                "antibiotic": "Meropenem",
+                "generic_name": "Meropenem",
+                "antibiotic_class": "Carbapenems",
+                "reason": "Predicted resistant by ML pipeline (64.5% >= 50%)"
+              },
+              {
+                "antibiotic": "Ciprofloxacin",
+                "generic_name": "Ciprofloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "reason": "Predicted resistant by ML pipeline (76.5% >= 50%)"
+              },
+              {
+                "antibiotic": "Levofloxacin",
+                "generic_name": "Levofloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "reason": "Predicted resistant by ML pipeline (75.8% >= 50%)"
+              },
+              {
+                "antibiotic": "Co-trimoxazole",
+                "generic_name": "Trimethoprim + Sulfamethoxazole",
+                "antibiotic_class": "Folate Pathway Inhibitors",
+                "reason": "Predicted resistant by ML pipeline (75.7% >= 50%)"
+              },
+              {
+                "antibiotic": "Doxycycline",
+                "generic_name": "Doxycycline",
+                "antibiotic_class": "Tetracyclines",
+                "reason": "Predicted resistant by ML pipeline (74.2% >= 50%)"
+              },
+              {
+                "antibiotic": "Minocycline",
+                "generic_name": "Minocycline",
+                "antibiotic_class": "Tetracyclines",
+                "reason": "Predicted resistant by ML pipeline (66.5% >= 50%)"
+              },
+              {
+                "antibiotic": "Tetracycline",
+                "generic_name": "Tetracycline",
+                "antibiotic_class": "Tetracyclines",
+                "reason": "Predicted resistant by ML pipeline (68.8% >= 50%)"
+              },
+              {
+                "antibiotic": "Chloramphenicol",
+                "generic_name": "Chloramphenicol",
+                "antibiotic_class": "Phenicols",
+                "reason": "Predicted resistant by ML pipeline (70.3% >= 50%)"
+              }
+            ],
+            "antibiotics_grouped_by_class": [
+              {
+                "antibiotic_class": "1st-Gen Cephalosporins",
+                "mean_resistance_percentage": 76.86,
+                "max_resistance_percentage": 76.86,
+                "predicted_resistant_count": 1,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Cefazolin",
+                    "generic_name": "Cefazolin",
+                    "antibiotic_class": "1st-Gen Cephalosporins",
+                    "resistance_probability": 0.7686,
+                    "resistance_percentage": 76.86,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Fluoroquinolones",
+                "mean_resistance_percentage": 76.17,
+                "max_resistance_percentage": 76.53,
+                "predicted_resistant_count": 2,
+                "applicable_antibiotics_count": 2,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Ciprofloxacin",
+                    "generic_name": "Ciprofloxacin",
+                    "antibiotic_class": "Fluoroquinolones",
+                    "resistance_probability": 0.7653,
+                    "resistance_percentage": 76.53,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Levofloxacin",
+                    "generic_name": "Levofloxacin",
+                    "antibiotic_class": "Fluoroquinolones",
+                    "resistance_probability": 0.7582,
+                    "resistance_percentage": 75.82,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "mean_resistance_percentage": 76.11,
+                "max_resistance_percentage": 76.34,
+                "predicted_resistant_count": 3,
+                "applicable_antibiotics_count": 3,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Ceftazidime",
+                    "generic_name": "Ceftazidime",
+                    "antibiotic_class": "3rd-Gen Cephalosporins",
+                    "resistance_probability": 0.7634,
+                    "resistance_percentage": 76.34,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Ceftriaxone",
+                    "generic_name": "Ceftriaxone",
+                    "antibiotic_class": "3rd-Gen Cephalosporins",
+                    "resistance_probability": 0.7633,
+                    "resistance_percentage": 76.33,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Cefotaxime",
+                    "generic_name": "Cefotaxime",
+                    "antibiotic_class": "3rd-Gen Cephalosporins",
+                    "resistance_probability": 0.7566,
+                    "resistance_percentage": 75.66,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Folate Pathway Inhibitors",
+                "mean_resistance_percentage": 75.69,
+                "max_resistance_percentage": 75.69,
+                "predicted_resistant_count": 1,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Co-trimoxazole",
+                    "generic_name": "Trimethoprim + Sulfamethoxazole",
+                    "antibiotic_class": "Folate Pathway Inhibitors",
+                    "resistance_probability": 0.7569,
+                    "resistance_percentage": 75.69,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "2nd-Gen Cephalosporins",
+                "mean_resistance_percentage": 75.65,
+                "max_resistance_percentage": 76.54,
+                "predicted_resistant_count": 2,
+                "applicable_antibiotics_count": 2,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Cefuroxime (oral)",
+                    "generic_name": "Cefuroxime (Oral)",
+                    "antibiotic_class": "2nd-Gen Cephalosporins",
+                    "resistance_probability": 0.7654,
+                    "resistance_percentage": 76.54,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Cefuroxime (parenteral)",
+                    "generic_name": "Cefuroxime (Parenteral)",
+                    "antibiotic_class": "2nd-Gen Cephalosporins",
+                    "resistance_probability": 0.7475,
+                    "resistance_percentage": 74.75,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "4th-Gen Cephalosporins",
+                "mean_resistance_percentage": 73.83,
+                "max_resistance_percentage": 73.83,
+                "predicted_resistant_count": 1,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Cefepime",
+                    "generic_name": "Cefepime",
+                    "antibiotic_class": "4th-Gen Cephalosporins",
+                    "resistance_probability": 0.7383,
+                    "resistance_percentage": 73.83,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Cephamycins (2nd-Gen)",
+                "mean_resistance_percentage": 73.45,
+                "max_resistance_percentage": 73.45,
+                "predicted_resistant_count": 1,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Cefoxitin",
+                    "generic_name": "Cefoxitin",
+                    "antibiotic_class": "Cephamycins (2nd-Gen)",
+                    "resistance_probability": 0.7345,
+                    "resistance_percentage": 73.45,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Monobactams",
+                "mean_resistance_percentage": 72.8,
+                "max_resistance_percentage": 72.8,
+                "predicted_resistant_count": 1,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Aztreonam",
+                    "generic_name": "Aztreonam",
+                    "antibiotic_class": "Monobactams",
+                    "resistance_probability": 0.728,
+                    "resistance_percentage": 72.8,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "mean_resistance_percentage": 72.6,
+                "max_resistance_percentage": 75.43,
+                "predicted_resistant_count": 3,
+                "applicable_antibiotics_count": 3,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Amoxicillin-clavulanate",
+                    "generic_name": "Amoxicillin + Clavulanic acid",
+                    "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                    "resistance_probability": 0.7543,
+                    "resistance_percentage": 75.43,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Ampicillin-sulbactam",
+                    "generic_name": "Ampicillin + Sulbactam",
+                    "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                    "resistance_probability": 0.7178,
+                    "resistance_percentage": 71.78,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Piperacillin-tazobactam",
+                    "generic_name": "Piperacillin + Tazobactam",
+                    "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                    "resistance_probability": 0.7059,
+                    "resistance_percentage": 70.59,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Aminoglycosides",
+                "mean_resistance_percentage": 71.25,
+                "max_resistance_percentage": 75.11,
+                "predicted_resistant_count": 3,
+                "applicable_antibiotics_count": 3,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Gentamicin",
+                    "generic_name": "Gentamicin",
+                    "antibiotic_class": "Aminoglycosides",
+                    "resistance_probability": 0.7511,
+                    "resistance_percentage": 75.11,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Tobramycin",
+                    "generic_name": "Tobramycin",
+                    "antibiotic_class": "Aminoglycosides",
+                    "resistance_probability": 0.7253,
+                    "resistance_percentage": 72.53,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Amikacin",
+                    "generic_name": "Amikacin",
+                    "antibiotic_class": "Aminoglycosides",
+                    "resistance_probability": 0.661,
+                    "resistance_percentage": 66.1,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Phenicols",
+                "mean_resistance_percentage": 70.29,
+                "max_resistance_percentage": 70.29,
+                "predicted_resistant_count": 1,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Chloramphenicol",
+                    "generic_name": "Chloramphenicol",
+                    "antibiotic_class": "Phenicols",
+                    "resistance_probability": 0.7029,
+                    "resistance_percentage": 70.29,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Tetracyclines",
+                "mean_resistance_percentage": 69.82,
+                "max_resistance_percentage": 74.23,
+                "predicted_resistant_count": 3,
+                "applicable_antibiotics_count": 3,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Doxycycline",
+                    "generic_name": "Doxycycline",
+                    "antibiotic_class": "Tetracyclines",
+                    "resistance_probability": 0.7423,
+                    "resistance_percentage": 74.23,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Tetracycline",
+                    "generic_name": "Tetracycline",
+                    "antibiotic_class": "Tetracyclines",
+                    "resistance_probability": 0.6875,
+                    "resistance_percentage": 68.75,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Minocycline",
+                    "generic_name": "Minocycline",
+                    "antibiotic_class": "Tetracyclines",
+                    "resistance_probability": 0.6648,
+                    "resistance_percentage": 66.48,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Carbapenems",
+                "mean_resistance_percentage": 67.2,
+                "max_resistance_percentage": 71.21,
+                "predicted_resistant_count": 3,
+                "applicable_antibiotics_count": 3,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Imipenem",
+                    "generic_name": "Imipenem",
+                    "antibiotic_class": "Carbapenems",
+                    "resistance_probability": 0.7121,
+                    "resistance_percentage": 71.21,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Ertapenem",
+                    "generic_name": "Ertapenem",
+                    "antibiotic_class": "Carbapenems",
+                    "resistance_probability": 0.659,
+                    "resistance_percentage": 65.9,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Meropenem",
+                    "generic_name": "Meropenem",
+                    "antibiotic_class": "Carbapenems",
+                    "resistance_probability": 0.6448,
+                    "resistance_percentage": 64.48,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              }
+            ]
+          },
+          "class_wise_resistance_percentage": [
+            {
+              "antibiotic_class": "1st-Gen Cephalosporins",
+              "resistance_percentage": 76.86,
+              "predicted_resistant_count": 1,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Fluoroquinolones",
+              "resistance_percentage": 76.17,
+              "predicted_resistant_count": 2,
+              "applicable_antibiotics_count": 2
+            },
+            {
+              "antibiotic_class": "3rd-Gen Cephalosporins",
+              "resistance_percentage": 76.11,
+              "predicted_resistant_count": 3,
+              "applicable_antibiotics_count": 3
+            },
+            {
+              "antibiotic_class": "Folate Pathway Inhibitors",
+              "resistance_percentage": 75.69,
+              "predicted_resistant_count": 1,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "2nd-Gen Cephalosporins",
+              "resistance_percentage": 75.65,
+              "predicted_resistant_count": 2,
+              "applicable_antibiotics_count": 2
+            },
+            {
+              "antibiotic_class": "4th-Gen Cephalosporins",
+              "resistance_percentage": 73.83,
+              "predicted_resistant_count": 1,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Cephamycins (2nd-Gen)",
+              "resistance_percentage": 73.45,
+              "predicted_resistant_count": 1,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Monobactams",
+              "resistance_percentage": 72.8,
+              "predicted_resistant_count": 1,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+              "resistance_percentage": 72.6,
+              "predicted_resistant_count": 3,
+              "applicable_antibiotics_count": 3
+            },
+            {
+              "antibiotic_class": "Aminoglycosides",
+              "resistance_percentage": 71.25,
+              "predicted_resistant_count": 3,
+              "applicable_antibiotics_count": 3
+            },
+            {
+              "antibiotic_class": "Phenicols",
+              "resistance_percentage": 70.29,
+              "predicted_resistant_count": 1,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Tetracyclines",
+              "resistance_percentage": 69.82,
+              "predicted_resistant_count": 3,
+              "applicable_antibiotics_count": 3
+            },
+            {
+              "antibiotic_class": "Carbapenems",
+              "resistance_percentage": 67.2,
+              "predicted_resistant_count": 3,
+              "applicable_antibiotics_count": 3
+            }
+          ],
+          "context": {
+            "address_locality_district": "Solapur, Maharashtra",
+            "date_of_admission": "2025-09-14"
+          }
+        },
+        {
+          "bacterial_species": "Pseudomonas aeruginosa",
+          "organism_metadata": {
+            "selected_species": "Pseudomonas aeruginosa",
+            "modeled_as": "Pseudomonas aeruginosa",
+            "limited_data": false,
+            "training_isolate_count": 682,
+            "mdr_tier": "Tier 1 (Magiorakos)",
+            "broad_group": "Non-fermenting Gram-negative bacilli"
+          },
+          "mdr_prediction": {
+            "mdr_probability": 0.5752,
+            "mdr_percentage": 57.52,
+            "predicted_mdr_status": "Yes",
+            "exploratory_risk_band": "Intermediate"
+          },
+          "antibiotic_resistance_prediction": {
+            "antibiotics_predicted_resistant": [
+              {
+                "antibiotic": "Ciprofloxacin",
+                "generic_name": "Ciprofloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "resistance_probability": 0.6894,
+                "resistance_percentage": 68.94,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Levofloxacin",
+                "generic_name": "Levofloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "resistance_probability": 0.6811,
+                "resistance_percentage": 68.11,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Ceftazidime",
+                "generic_name": "Ceftazidime",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "resistance_probability": 0.6764,
+                "resistance_percentage": 67.64,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Tobramycin",
+                "generic_name": "Tobramycin",
+                "antibiotic_class": "Aminoglycosides",
+                "resistance_probability": 0.6521,
+                "resistance_percentage": 65.21,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Gentamicin",
+                "generic_name": "Gentamicin",
+                "antibiotic_class": "Aminoglycosides",
+                "resistance_probability": 0.6372,
+                "resistance_percentage": 63.72,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Cefepime",
+                "generic_name": "Cefepime",
+                "antibiotic_class": "4th-Gen Cephalosporins",
+                "resistance_probability": 0.6184,
+                "resistance_percentage": 61.84,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Aztreonam",
+                "generic_name": "Aztreonam",
+                "antibiotic_class": "Monobactams",
+                "resistance_probability": 0.5983,
+                "resistance_percentage": 59.83,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Piperacillin-tazobactam",
+                "generic_name": "Piperacillin + Tazobactam",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "resistance_probability": 0.5602,
+                "resistance_percentage": 56.02,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Meropenem",
+                "generic_name": "Meropenem",
+                "antibiotic_class": "Carbapenems",
+                "resistance_probability": 0.5352,
+                "resistance_percentage": 53.52,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Imipenem",
+                "generic_name": "Imipenem",
+                "antibiotic_class": "Carbapenems",
+                "resistance_probability": 0.5175,
+                "resistance_percentage": 51.75,
+                "predicted_status": "Resistant"
+              },
+              {
+                "antibiotic": "Amikacin",
+                "generic_name": "Amikacin",
+                "antibiotic_class": "Aminoglycosides",
+                "resistance_probability": 0.5029,
+                "resistance_percentage": 50.29,
+                "predicted_status": "Resistant"
+              }
+            ],
+            "antibiotics_predicted_susceptible": [],
+            "antibiotics_predicted_not_useful": [
+              {
+                "antibiotic": "Ampicillin",
+                "generic_name": "Ampicillin",
+                "antibiotic_class": "Penicillins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Penicillin G",
+                "generic_name": "Benzylpenicillin (Penicillin G)",
+                "antibiotic_class": "Penicillins",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Amoxicillin-clavulanate",
+                "generic_name": "Amoxicillin + Clavulanic acid",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Ampicillin-sulbactam",
+                "generic_name": "Ampicillin + Sulbactam",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Cefazolin",
+                "generic_name": "Cefazolin",
+                "antibiotic_class": "1st-Gen Cephalosporins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Cefazolin (uncomplicated UTI)",
+                "generic_name": "Cefazolin",
+                "antibiotic_class": "1st-Gen Cephalosporins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Cefuroxime (parenteral)",
+                "generic_name": "Cefuroxime (Parenteral)",
+                "antibiotic_class": "2nd-Gen Cephalosporins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Cefuroxime (oral)",
+                "generic_name": "Cefuroxime (Oral)",
+                "antibiotic_class": "2nd-Gen Cephalosporins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Cefoxitin",
+                "generic_name": "Cefoxitin",
+                "antibiotic_class": "Cephamycins (2nd-Gen)",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Cefotaxime",
+                "generic_name": "Cefotaxime",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Ceftriaxone",
+                "generic_name": "Ceftriaxone",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Ertapenem",
+                "generic_name": "Ertapenem",
+                "antibiotic_class": "Carbapenems",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Norfloxacin",
+                "generic_name": "Norfloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "reason": "CLSI urinary-only agent (not useful for non-urine specimen)"
+              },
+              {
+                "antibiotic": "Co-trimoxazole",
+                "generic_name": "Trimethoprim + Sulfamethoxazole",
+                "antibiotic_class": "Folate Pathway Inhibitors",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Doxycycline",
+                "generic_name": "Doxycycline",
+                "antibiotic_class": "Tetracyclines",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Minocycline",
+                "generic_name": "Minocycline",
+                "antibiotic_class": "Tetracyclines",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Tetracycline",
+                "generic_name": "Tetracycline",
+                "antibiotic_class": "Tetracyclines",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Azithromycin",
+                "generic_name": "Azithromycin",
+                "antibiotic_class": "Macrolides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Erythromycin",
+                "generic_name": "Erythromycin",
+                "antibiotic_class": "Macrolides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Clindamycin",
+                "generic_name": "Clindamycin",
+                "antibiotic_class": "Lincosamides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Chloramphenicol",
+                "generic_name": "Chloramphenicol",
+                "antibiotic_class": "Phenicols",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Vancomycin",
+                "generic_name": "Vancomycin",
+                "antibiotic_class": "Glycopeptides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Teicoplanin",
+                "generic_name": "Teicoplanin",
+                "antibiotic_class": "Glycopeptides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Linezolid",
+                "generic_name": "Linezolid",
+                "antibiotic_class": "Oxazolidinones",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Rifampicin",
+                "generic_name": "Rifampicin",
+                "antibiotic_class": "Ansamycins",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Nitrofurantoin",
+                "generic_name": "Nitrofurantoin",
+                "antibiotic_class": "Nitrofurans",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Fosfomycin",
+                "generic_name": "Fosfomycin",
+                "antibiotic_class": "Phosphonic Acids",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Amikacin",
+                "generic_name": "Amikacin",
+                "antibiotic_class": "Aminoglycosides",
+                "reason": "Predicted resistant by ML pipeline (50.3% >= 50%)"
+              },
+              {
+                "antibiotic": "Gentamicin",
+                "generic_name": "Gentamicin",
+                "antibiotic_class": "Aminoglycosides",
+                "reason": "Predicted resistant by ML pipeline (63.7% >= 50%)"
+              },
+              {
+                "antibiotic": "Tobramycin",
+                "generic_name": "Tobramycin",
+                "antibiotic_class": "Aminoglycosides",
+                "reason": "Predicted resistant by ML pipeline (65.2% >= 50%)"
+              },
+              {
+                "antibiotic": "Piperacillin-tazobactam",
+                "generic_name": "Piperacillin + Tazobactam",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "reason": "Predicted resistant by ML pipeline (56.0% >= 50%)"
+              },
+              {
+                "antibiotic": "Ceftazidime",
+                "generic_name": "Ceftazidime",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "reason": "Predicted resistant by ML pipeline (67.6% >= 50%)"
+              },
+              {
+                "antibiotic": "Cefepime",
+                "generic_name": "Cefepime",
+                "antibiotic_class": "4th-Gen Cephalosporins",
+                "reason": "Predicted resistant by ML pipeline (61.8% >= 50%)"
+              },
+              {
+                "antibiotic": "Aztreonam",
+                "generic_name": "Aztreonam",
+                "antibiotic_class": "Monobactams",
+                "reason": "Predicted resistant by ML pipeline (59.8% >= 50%)"
+              },
+              {
+                "antibiotic": "Imipenem",
+                "generic_name": "Imipenem",
+                "antibiotic_class": "Carbapenems",
+                "reason": "Predicted resistant by ML pipeline (51.8% >= 50%)"
+              },
+              {
+                "antibiotic": "Meropenem",
+                "generic_name": "Meropenem",
+                "antibiotic_class": "Carbapenems",
+                "reason": "Predicted resistant by ML pipeline (53.5% >= 50%)"
+              },
+              {
+                "antibiotic": "Ciprofloxacin",
+                "generic_name": "Ciprofloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "reason": "Predicted resistant by ML pipeline (68.9% >= 50%)"
+              },
+              {
+                "antibiotic": "Levofloxacin",
+                "generic_name": "Levofloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "reason": "Predicted resistant by ML pipeline (68.1% >= 50%)"
+              }
+            ],
+            "antibiotics_grouped_by_class": [
+              {
+                "antibiotic_class": "Fluoroquinolones",
+                "mean_resistance_percentage": 68.53,
+                "max_resistance_percentage": 68.94,
+                "predicted_resistant_count": 2,
+                "applicable_antibiotics_count": 2,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Ciprofloxacin",
+                    "generic_name": "Ciprofloxacin",
+                    "antibiotic_class": "Fluoroquinolones",
+                    "resistance_probability": 0.6894,
+                    "resistance_percentage": 68.94,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Levofloxacin",
+                    "generic_name": "Levofloxacin",
+                    "antibiotic_class": "Fluoroquinolones",
+                    "resistance_probability": 0.6811,
+                    "resistance_percentage": 68.11,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "mean_resistance_percentage": 67.64,
+                "max_resistance_percentage": 67.64,
+                "predicted_resistant_count": 1,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Ceftazidime",
+                    "generic_name": "Ceftazidime",
+                    "antibiotic_class": "3rd-Gen Cephalosporins",
+                    "resistance_probability": 0.6764,
+                    "resistance_percentage": 67.64,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "4th-Gen Cephalosporins",
+                "mean_resistance_percentage": 61.84,
+                "max_resistance_percentage": 61.84,
+                "predicted_resistant_count": 1,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Cefepime",
+                    "generic_name": "Cefepime",
+                    "antibiotic_class": "4th-Gen Cephalosporins",
+                    "resistance_probability": 0.6184,
+                    "resistance_percentage": 61.84,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Monobactams",
+                "mean_resistance_percentage": 59.83,
+                "max_resistance_percentage": 59.83,
+                "predicted_resistant_count": 1,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Aztreonam",
+                    "generic_name": "Aztreonam",
+                    "antibiotic_class": "Monobactams",
+                    "resistance_probability": 0.5983,
+                    "resistance_percentage": 59.83,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Aminoglycosides",
+                "mean_resistance_percentage": 59.74,
+                "max_resistance_percentage": 65.21,
+                "predicted_resistant_count": 3,
+                "applicable_antibiotics_count": 3,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Tobramycin",
+                    "generic_name": "Tobramycin",
+                    "antibiotic_class": "Aminoglycosides",
+                    "resistance_probability": 0.6521,
+                    "resistance_percentage": 65.21,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Gentamicin",
+                    "generic_name": "Gentamicin",
+                    "antibiotic_class": "Aminoglycosides",
+                    "resistance_probability": 0.6372,
+                    "resistance_percentage": 63.72,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Amikacin",
+                    "generic_name": "Amikacin",
+                    "antibiotic_class": "Aminoglycosides",
+                    "resistance_probability": 0.5029,
+                    "resistance_percentage": 50.29,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "mean_resistance_percentage": 56.02,
+                "max_resistance_percentage": 56.02,
+                "predicted_resistant_count": 1,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Piperacillin-tazobactam",
+                    "generic_name": "Piperacillin + Tazobactam",
+                    "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                    "resistance_probability": 0.5602,
+                    "resistance_percentage": 56.02,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Carbapenems",
+                "mean_resistance_percentage": 52.64,
+                "max_resistance_percentage": 53.52,
+                "predicted_resistant_count": 2,
+                "applicable_antibiotics_count": 2,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Meropenem",
+                    "generic_name": "Meropenem",
+                    "antibiotic_class": "Carbapenems",
+                    "resistance_probability": 0.5352,
+                    "resistance_percentage": 53.52,
+                    "predicted_status": "Resistant"
+                  },
+                  {
+                    "antibiotic": "Imipenem",
+                    "generic_name": "Imipenem",
+                    "antibiotic_class": "Carbapenems",
+                    "resistance_probability": 0.5175,
+                    "resistance_percentage": 51.75,
+                    "predicted_status": "Resistant"
+                  }
+                ]
+              }
+            ]
+          },
+          "class_wise_resistance_percentage": [
+            {
+              "antibiotic_class": "Fluoroquinolones",
+              "resistance_percentage": 68.53,
+              "predicted_resistant_count": 2,
+              "applicable_antibiotics_count": 2
+            },
+            {
+              "antibiotic_class": "3rd-Gen Cephalosporins",
+              "resistance_percentage": 67.64,
+              "predicted_resistant_count": 1,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "4th-Gen Cephalosporins",
+              "resistance_percentage": 61.84,
+              "predicted_resistant_count": 1,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Monobactams",
+              "resistance_percentage": 59.83,
+              "predicted_resistant_count": 1,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Aminoglycosides",
+              "resistance_percentage": 59.74,
+              "predicted_resistant_count": 3,
+              "applicable_antibiotics_count": 3
+            },
+            {
+              "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+              "resistance_percentage": 56.02,
+              "predicted_resistant_count": 1,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Carbapenems",
+              "resistance_percentage": 52.64,
+              "predicted_resistant_count": 2,
+              "applicable_antibiotics_count": 2
+            }
+          ],
+          "context": {
+            "address_locality_district": "Solapur, Maharashtra",
+            "date_of_admission": "2025-09-14"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_name": "Outpatient Urinary Case + Rare Fallback Species",
+    "result": {
+      "model_info": {
+        "model_name": "Model B: Logistic Regression",
+        "model_version": "1.0.0",
+        "data_period": "2024-01-01 to 2025-12-31",
+        "clsi_edition": "CLSI M100 (36th ed., 2026)",
+        "total_training_isolates": 10000,
+        "disclaimer": "Model trained on synthetic demonstration dataset (mdr_synthetic_training_10000.csv) and CLSI breakpoints (clsi_zone_breakpoints.csv). Not for clinical decision-making until retrained and prospectively validated on IEC-approved hospital microbiology records."
+      },
+      "patient_inputs": {
+        "selected_bacterial_species": [
+          "Escherichia coli",
+          "Enterococcus faecalis",
+          "Other"
+        ],
+        "age_decimal_years": 32.3333,
+        "sex": "Female",
+        "date_of_admission": "2025-06-02",
+        "address_locality_district": "Kumbhari, Solapur",
+        "clinical_department": "Obstetrics and Gynaecology (OBGY)",
+        "specimen_type": "Urine",
+        "patient_setting": "Outpatient (OPD)"
+      },
+      "predictions_by_species": [
+        {
+          "bacterial_species": "Escherichia coli",
+          "organism_metadata": {
+            "selected_species": "Escherichia coli",
+            "modeled_as": "Escherichia coli",
+            "limited_data": false,
+            "training_isolate_count": 1999,
+            "mdr_tier": "Tier 1 (Magiorakos)",
+            "broad_group": "Enterobacterales"
+          },
+          "mdr_prediction": {
+            "mdr_probability": 0.305,
+            "mdr_percentage": 30.5,
+            "predicted_mdr_status": "No",
+            "exploratory_risk_band": "Intermediate"
+          },
+          "antibiotic_resistance_prediction": {
+            "antibiotics_predicted_resistant": [],
+            "antibiotics_predicted_susceptible": [
+              {
+                "antibiotic": "Fosfomycin",
+                "generic_name": "Fosfomycin",
+                "antibiotic_class": "Phosphonic Acids",
+                "resistance_probability": 0.0821,
+                "resistance_percentage": 8.21,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Meropenem",
+                "generic_name": "Meropenem",
+                "antibiotic_class": "Carbapenems",
+                "resistance_probability": 0.1709,
+                "resistance_percentage": 17.09,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Imipenem",
+                "generic_name": "Imipenem",
+                "antibiotic_class": "Carbapenems",
+                "resistance_probability": 0.1788,
+                "resistance_percentage": 17.88,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Ertapenem",
+                "generic_name": "Ertapenem",
+                "antibiotic_class": "Carbapenems",
+                "resistance_probability": 0.1898,
+                "resistance_percentage": 18.98,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Nitrofurantoin",
+                "generic_name": "Nitrofurantoin",
+                "antibiotic_class": "Nitrofurans",
+                "resistance_probability": 0.1925,
+                "resistance_percentage": 19.25,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Amikacin",
+                "generic_name": "Amikacin",
+                "antibiotic_class": "Aminoglycosides",
+                "resistance_probability": 0.1958,
+                "resistance_percentage": 19.58,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Minocycline",
+                "generic_name": "Minocycline",
+                "antibiotic_class": "Tetracyclines",
+                "resistance_probability": 0.2037,
+                "resistance_percentage": 20.37,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Aztreonam",
+                "generic_name": "Aztreonam",
+                "antibiotic_class": "Monobactams",
+                "resistance_probability": 0.2295,
+                "resistance_percentage": 22.95,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Tetracycline",
+                "generic_name": "Tetracycline",
+                "antibiotic_class": "Tetracyclines",
+                "resistance_probability": 0.258,
+                "resistance_percentage": 25.8,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Doxycycline",
+                "generic_name": "Doxycycline",
+                "antibiotic_class": "Tetracyclines",
+                "resistance_probability": 0.2773,
+                "resistance_percentage": 27.73,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Piperacillin-tazobactam",
+                "generic_name": "Piperacillin + Tazobactam",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "resistance_probability": 0.2778,
+                "resistance_percentage": 27.78,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Cefoxitin",
+                "generic_name": "Cefoxitin",
+                "antibiotic_class": "Cephamycins (2nd-Gen)",
+                "resistance_probability": 0.2821,
+                "resistance_percentage": 28.21,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Gentamicin",
+                "generic_name": "Gentamicin",
+                "antibiotic_class": "Aminoglycosides",
+                "resistance_probability": 0.2848,
+                "resistance_percentage": 28.48,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Cefepime",
+                "generic_name": "Cefepime",
+                "antibiotic_class": "4th-Gen Cephalosporins",
+                "resistance_probability": 0.2926,
+                "resistance_percentage": 29.26,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Cefuroxime (oral)",
+                "generic_name": "Cefuroxime (Oral)",
+                "antibiotic_class": "2nd-Gen Cephalosporins",
+                "resistance_probability": 0.2978,
+                "resistance_percentage": 29.78,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Cefuroxime (parenteral)",
+                "generic_name": "Cefuroxime (Parenteral)",
+                "antibiotic_class": "2nd-Gen Cephalosporins",
+                "resistance_probability": 0.3021,
+                "resistance_percentage": 30.21,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Cefazolin (uncomplicated UTI)",
+                "generic_name": "Cefazolin",
+                "antibiotic_class": "1st-Gen Cephalosporins",
+                "resistance_probability": 0.3074,
+                "resistance_percentage": 30.74,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Chloramphenicol",
+                "generic_name": "Chloramphenicol",
+                "antibiotic_class": "Phenicols",
+                "resistance_probability": 0.3088,
+                "resistance_percentage": 30.88,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Ceftriaxone",
+                "generic_name": "Ceftriaxone",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "resistance_probability": 0.3155,
+                "resistance_percentage": 31.55,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Co-trimoxazole",
+                "generic_name": "Trimethoprim + Sulfamethoxazole",
+                "antibiotic_class": "Folate Pathway Inhibitors",
+                "resistance_probability": 0.3184,
+                "resistance_percentage": 31.84,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Norfloxacin",
+                "generic_name": "Norfloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "resistance_probability": 0.3204,
+                "resistance_percentage": 32.04,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Ceftazidime",
+                "generic_name": "Ceftazidime",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "resistance_probability": 0.3283,
+                "resistance_percentage": 32.83,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Tobramycin",
+                "generic_name": "Tobramycin",
+                "antibiotic_class": "Aminoglycosides",
+                "resistance_probability": 0.3333,
+                "resistance_percentage": 33.33,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Ampicillin-sulbactam",
+                "generic_name": "Ampicillin + Sulbactam",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "resistance_probability": 0.3381,
+                "resistance_percentage": 33.81,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Ciprofloxacin",
+                "generic_name": "Ciprofloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "resistance_probability": 0.3477,
+                "resistance_percentage": 34.77,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Amoxicillin-clavulanate",
+                "generic_name": "Amoxicillin + Clavulanic acid",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "resistance_probability": 0.3584,
+                "resistance_percentage": 35.84,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Levofloxacin",
+                "generic_name": "Levofloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "resistance_probability": 0.3697,
+                "resistance_percentage": 36.97,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Cefazolin",
+                "generic_name": "Cefazolin",
+                "antibiotic_class": "1st-Gen Cephalosporins",
+                "resistance_probability": 0.3704,
+                "resistance_percentage": 37.04,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Cefotaxime",
+                "generic_name": "Cefotaxime",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "resistance_probability": 0.3939,
+                "resistance_percentage": 39.39,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Ampicillin",
+                "generic_name": "Ampicillin",
+                "antibiotic_class": "Penicillins",
+                "resistance_probability": 0.4479,
+                "resistance_percentage": 44.79,
+                "predicted_status": "Susceptible"
+              }
+            ],
+            "antibiotics_predicted_not_useful": [
+              {
+                "antibiotic": "Penicillin G",
+                "generic_name": "Benzylpenicillin (Penicillin G)",
+                "antibiotic_class": "Penicillins",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Azithromycin",
+                "generic_name": "Azithromycin",
+                "antibiotic_class": "Macrolides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Erythromycin",
+                "generic_name": "Erythromycin",
+                "antibiotic_class": "Macrolides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Clindamycin",
+                "generic_name": "Clindamycin",
+                "antibiotic_class": "Lincosamides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Vancomycin",
+                "generic_name": "Vancomycin",
+                "antibiotic_class": "Glycopeptides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Teicoplanin",
+                "generic_name": "Teicoplanin",
+                "antibiotic_class": "Glycopeptides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Linezolid",
+                "generic_name": "Linezolid",
+                "antibiotic_class": "Oxazolidinones",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Rifampicin",
+                "generic_name": "Rifampicin",
+                "antibiotic_class": "Ansamycins",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              }
+            ],
+            "antibiotics_grouped_by_class": [
+              {
+                "antibiotic_class": "Penicillins",
+                "mean_resistance_percentage": 44.79,
+                "max_resistance_percentage": 44.79,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Ampicillin",
+                    "generic_name": "Ampicillin",
+                    "antibiotic_class": "Penicillins",
+                    "resistance_probability": 0.4479,
+                    "resistance_percentage": 44.79,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "mean_resistance_percentage": 34.59,
+                "max_resistance_percentage": 39.39,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 3,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Cefotaxime",
+                    "generic_name": "Cefotaxime",
+                    "antibiotic_class": "3rd-Gen Cephalosporins",
+                    "resistance_probability": 0.3939,
+                    "resistance_percentage": 39.39,
+                    "predicted_status": "Susceptible"
+                  },
+                  {
+                    "antibiotic": "Ceftazidime",
+                    "generic_name": "Ceftazidime",
+                    "antibiotic_class": "3rd-Gen Cephalosporins",
+                    "resistance_probability": 0.3283,
+                    "resistance_percentage": 32.83,
+                    "predicted_status": "Susceptible"
+                  },
+                  {
+                    "antibiotic": "Ceftriaxone",
+                    "generic_name": "Ceftriaxone",
+                    "antibiotic_class": "3rd-Gen Cephalosporins",
+                    "resistance_probability": 0.3155,
+                    "resistance_percentage": 31.55,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Fluoroquinolones",
+                "mean_resistance_percentage": 34.59,
+                "max_resistance_percentage": 36.97,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 3,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Levofloxacin",
+                    "generic_name": "Levofloxacin",
+                    "antibiotic_class": "Fluoroquinolones",
+                    "resistance_probability": 0.3697,
+                    "resistance_percentage": 36.97,
+                    "predicted_status": "Susceptible"
+                  },
+                  {
+                    "antibiotic": "Ciprofloxacin",
+                    "generic_name": "Ciprofloxacin",
+                    "antibiotic_class": "Fluoroquinolones",
+                    "resistance_probability": 0.3477,
+                    "resistance_percentage": 34.77,
+                    "predicted_status": "Susceptible"
+                  },
+                  {
+                    "antibiotic": "Norfloxacin",
+                    "generic_name": "Norfloxacin",
+                    "antibiotic_class": "Fluoroquinolones",
+                    "resistance_probability": 0.3204,
+                    "resistance_percentage": 32.04,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "1st-Gen Cephalosporins",
+                "mean_resistance_percentage": 33.89,
+                "max_resistance_percentage": 37.04,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 2,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Cefazolin",
+                    "generic_name": "Cefazolin",
+                    "antibiotic_class": "1st-Gen Cephalosporins",
+                    "resistance_probability": 0.3704,
+                    "resistance_percentage": 37.04,
+                    "predicted_status": "Susceptible"
+                  },
+                  {
+                    "antibiotic": "Cefazolin (uncomplicated UTI)",
+                    "generic_name": "Cefazolin",
+                    "antibiotic_class": "1st-Gen Cephalosporins",
+                    "resistance_probability": 0.3074,
+                    "resistance_percentage": 30.74,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "mean_resistance_percentage": 32.48,
+                "max_resistance_percentage": 35.84,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 3,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Amoxicillin-clavulanate",
+                    "generic_name": "Amoxicillin + Clavulanic acid",
+                    "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                    "resistance_probability": 0.3584,
+                    "resistance_percentage": 35.84,
+                    "predicted_status": "Susceptible"
+                  },
+                  {
+                    "antibiotic": "Ampicillin-sulbactam",
+                    "generic_name": "Ampicillin + Sulbactam",
+                    "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                    "resistance_probability": 0.3381,
+                    "resistance_percentage": 33.81,
+                    "predicted_status": "Susceptible"
+                  },
+                  {
+                    "antibiotic": "Piperacillin-tazobactam",
+                    "generic_name": "Piperacillin + Tazobactam",
+                    "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                    "resistance_probability": 0.2778,
+                    "resistance_percentage": 27.78,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Folate Pathway Inhibitors",
+                "mean_resistance_percentage": 31.84,
+                "max_resistance_percentage": 31.84,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Co-trimoxazole",
+                    "generic_name": "Trimethoprim + Sulfamethoxazole",
+                    "antibiotic_class": "Folate Pathway Inhibitors",
+                    "resistance_probability": 0.3184,
+                    "resistance_percentage": 31.84,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Phenicols",
+                "mean_resistance_percentage": 30.88,
+                "max_resistance_percentage": 30.88,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Chloramphenicol",
+                    "generic_name": "Chloramphenicol",
+                    "antibiotic_class": "Phenicols",
+                    "resistance_probability": 0.3088,
+                    "resistance_percentage": 30.88,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "2nd-Gen Cephalosporins",
+                "mean_resistance_percentage": 30.0,
+                "max_resistance_percentage": 30.21,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 2,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Cefuroxime (parenteral)",
+                    "generic_name": "Cefuroxime (Parenteral)",
+                    "antibiotic_class": "2nd-Gen Cephalosporins",
+                    "resistance_probability": 0.3021,
+                    "resistance_percentage": 30.21,
+                    "predicted_status": "Susceptible"
+                  },
+                  {
+                    "antibiotic": "Cefuroxime (oral)",
+                    "generic_name": "Cefuroxime (Oral)",
+                    "antibiotic_class": "2nd-Gen Cephalosporins",
+                    "resistance_probability": 0.2978,
+                    "resistance_percentage": 29.78,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "4th-Gen Cephalosporins",
+                "mean_resistance_percentage": 29.26,
+                "max_resistance_percentage": 29.26,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Cefepime",
+                    "generic_name": "Cefepime",
+                    "antibiotic_class": "4th-Gen Cephalosporins",
+                    "resistance_probability": 0.2926,
+                    "resistance_percentage": 29.26,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Cephamycins (2nd-Gen)",
+                "mean_resistance_percentage": 28.21,
+                "max_resistance_percentage": 28.21,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Cefoxitin",
+                    "generic_name": "Cefoxitin",
+                    "antibiotic_class": "Cephamycins (2nd-Gen)",
+                    "resistance_probability": 0.2821,
+                    "resistance_percentage": 28.21,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Aminoglycosides",
+                "mean_resistance_percentage": 27.13,
+                "max_resistance_percentage": 33.33,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 3,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Tobramycin",
+                    "generic_name": "Tobramycin",
+                    "antibiotic_class": "Aminoglycosides",
+                    "resistance_probability": 0.3333,
+                    "resistance_percentage": 33.33,
+                    "predicted_status": "Susceptible"
+                  },
+                  {
+                    "antibiotic": "Gentamicin",
+                    "generic_name": "Gentamicin",
+                    "antibiotic_class": "Aminoglycosides",
+                    "resistance_probability": 0.2848,
+                    "resistance_percentage": 28.48,
+                    "predicted_status": "Susceptible"
+                  },
+                  {
+                    "antibiotic": "Amikacin",
+                    "generic_name": "Amikacin",
+                    "antibiotic_class": "Aminoglycosides",
+                    "resistance_probability": 0.1958,
+                    "resistance_percentage": 19.58,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Tetracyclines",
+                "mean_resistance_percentage": 24.63,
+                "max_resistance_percentage": 27.73,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 3,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Doxycycline",
+                    "generic_name": "Doxycycline",
+                    "antibiotic_class": "Tetracyclines",
+                    "resistance_probability": 0.2773,
+                    "resistance_percentage": 27.73,
+                    "predicted_status": "Susceptible"
+                  },
+                  {
+                    "antibiotic": "Tetracycline",
+                    "generic_name": "Tetracycline",
+                    "antibiotic_class": "Tetracyclines",
+                    "resistance_probability": 0.258,
+                    "resistance_percentage": 25.8,
+                    "predicted_status": "Susceptible"
+                  },
+                  {
+                    "antibiotic": "Minocycline",
+                    "generic_name": "Minocycline",
+                    "antibiotic_class": "Tetracyclines",
+                    "resistance_probability": 0.2037,
+                    "resistance_percentage": 20.37,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Monobactams",
+                "mean_resistance_percentage": 22.95,
+                "max_resistance_percentage": 22.95,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Aztreonam",
+                    "generic_name": "Aztreonam",
+                    "antibiotic_class": "Monobactams",
+                    "resistance_probability": 0.2295,
+                    "resistance_percentage": 22.95,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Nitrofurans",
+                "mean_resistance_percentage": 19.25,
+                "max_resistance_percentage": 19.25,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Nitrofurantoin",
+                    "generic_name": "Nitrofurantoin",
+                    "antibiotic_class": "Nitrofurans",
+                    "resistance_probability": 0.1925,
+                    "resistance_percentage": 19.25,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Carbapenems",
+                "mean_resistance_percentage": 17.98,
+                "max_resistance_percentage": 18.98,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 3,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Ertapenem",
+                    "generic_name": "Ertapenem",
+                    "antibiotic_class": "Carbapenems",
+                    "resistance_probability": 0.1898,
+                    "resistance_percentage": 18.98,
+                    "predicted_status": "Susceptible"
+                  },
+                  {
+                    "antibiotic": "Imipenem",
+                    "generic_name": "Imipenem",
+                    "antibiotic_class": "Carbapenems",
+                    "resistance_probability": 0.1788,
+                    "resistance_percentage": 17.88,
+                    "predicted_status": "Susceptible"
+                  },
+                  {
+                    "antibiotic": "Meropenem",
+                    "generic_name": "Meropenem",
+                    "antibiotic_class": "Carbapenems",
+                    "resistance_probability": 0.1709,
+                    "resistance_percentage": 17.09,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Phosphonic Acids",
+                "mean_resistance_percentage": 8.21,
+                "max_resistance_percentage": 8.21,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Fosfomycin",
+                    "generic_name": "Fosfomycin",
+                    "antibiotic_class": "Phosphonic Acids",
+                    "resistance_probability": 0.0821,
+                    "resistance_percentage": 8.21,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              }
+            ]
+          },
+          "class_wise_resistance_percentage": [
+            {
+              "antibiotic_class": "Penicillins",
+              "resistance_percentage": 44.79,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "3rd-Gen Cephalosporins",
+              "resistance_percentage": 34.59,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 3
+            },
+            {
+              "antibiotic_class": "Fluoroquinolones",
+              "resistance_percentage": 34.59,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 3
+            },
+            {
+              "antibiotic_class": "1st-Gen Cephalosporins",
+              "resistance_percentage": 33.89,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 2
+            },
+            {
+              "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+              "resistance_percentage": 32.48,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 3
+            },
+            {
+              "antibiotic_class": "Folate Pathway Inhibitors",
+              "resistance_percentage": 31.84,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Phenicols",
+              "resistance_percentage": 30.88,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "2nd-Gen Cephalosporins",
+              "resistance_percentage": 30.0,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 2
+            },
+            {
+              "antibiotic_class": "4th-Gen Cephalosporins",
+              "resistance_percentage": 29.26,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Cephamycins (2nd-Gen)",
+              "resistance_percentage": 28.21,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Aminoglycosides",
+              "resistance_percentage": 27.13,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 3
+            },
+            {
+              "antibiotic_class": "Tetracyclines",
+              "resistance_percentage": 24.63,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 3
+            },
+            {
+              "antibiotic_class": "Monobactams",
+              "resistance_percentage": 22.95,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Nitrofurans",
+              "resistance_percentage": 19.25,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Carbapenems",
+              "resistance_percentage": 17.98,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 3
+            },
+            {
+              "antibiotic_class": "Phosphonic Acids",
+              "resistance_percentage": 8.21,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 1
+            }
+          ],
+          "context": {
+            "address_locality_district": "Kumbhari, Solapur",
+            "date_of_admission": "2025-06-02"
+          }
+        },
+        {
+          "bacterial_species": "Enterococcus faecalis",
+          "organism_metadata": {
+            "selected_species": "Enterococcus faecalis",
+            "modeled_as": "Enterococcus faecalis",
+            "limited_data": false,
+            "training_isolate_count": 277,
+            "mdr_tier": "Tier 1 (Magiorakos)",
+            "broad_group": "Gram-positive bacteria"
+          },
+          "mdr_prediction": {
+            "mdr_probability": 0.1372,
+            "mdr_percentage": 13.72,
+            "predicted_mdr_status": "No",
+            "exploratory_risk_band": "Lower estimated risk"
+          },
+          "antibiotic_resistance_prediction": {
+            "antibiotics_predicted_resistant": [],
+            "antibiotics_predicted_susceptible": [
+              {
+                "antibiotic": "Teicoplanin",
+                "generic_name": "Teicoplanin",
+                "antibiotic_class": "Glycopeptides",
+                "resistance_probability": 0.0257,
+                "resistance_percentage": 2.57,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Vancomycin",
+                "generic_name": "Vancomycin",
+                "antibiotic_class": "Glycopeptides",
+                "resistance_probability": 0.0274,
+                "resistance_percentage": 2.74,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Fosfomycin",
+                "generic_name": "Fosfomycin",
+                "antibiotic_class": "Phosphonic Acids",
+                "resistance_probability": 0.0433,
+                "resistance_percentage": 4.33,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Linezolid",
+                "generic_name": "Linezolid",
+                "antibiotic_class": "Oxazolidinones",
+                "resistance_probability": 0.058,
+                "resistance_percentage": 5.8,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Minocycline",
+                "generic_name": "Minocycline",
+                "antibiotic_class": "Tetracyclines",
+                "resistance_probability": 0.1204,
+                "resistance_percentage": 12.04,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Nitrofurantoin",
+                "generic_name": "Nitrofurantoin",
+                "antibiotic_class": "Nitrofurans",
+                "resistance_probability": 0.1409,
+                "resistance_percentage": 14.09,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Rifampicin",
+                "generic_name": "Rifampicin",
+                "antibiotic_class": "Ansamycins",
+                "resistance_probability": 0.1632,
+                "resistance_percentage": 16.32,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Doxycycline",
+                "generic_name": "Doxycycline",
+                "antibiotic_class": "Tetracyclines",
+                "resistance_probability": 0.1799,
+                "resistance_percentage": 17.99,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Tetracycline",
+                "generic_name": "Tetracycline",
+                "antibiotic_class": "Tetracyclines",
+                "resistance_probability": 0.2081,
+                "resistance_percentage": 20.81,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Chloramphenicol",
+                "generic_name": "Chloramphenicol",
+                "antibiotic_class": "Phenicols",
+                "resistance_probability": 0.2482,
+                "resistance_percentage": 24.82,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Levofloxacin",
+                "generic_name": "Levofloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "resistance_probability": 0.2718,
+                "resistance_percentage": 27.18,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Norfloxacin",
+                "generic_name": "Norfloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "resistance_probability": 0.2872,
+                "resistance_percentage": 28.72,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Ciprofloxacin",
+                "generic_name": "Ciprofloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "resistance_probability": 0.2966,
+                "resistance_percentage": 29.66,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Penicillin G",
+                "generic_name": "Benzylpenicillin (Penicillin G)",
+                "antibiotic_class": "Penicillins",
+                "resistance_probability": 0.3214,
+                "resistance_percentage": 32.14,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Erythromycin",
+                "generic_name": "Erythromycin",
+                "antibiotic_class": "Macrolides",
+                "resistance_probability": 0.35,
+                "resistance_percentage": 35.0,
+                "predicted_status": "Susceptible"
+              },
+              {
+                "antibiotic": "Ampicillin",
+                "generic_name": "Ampicillin",
+                "antibiotic_class": "Penicillins",
+                "resistance_probability": 0.4651,
+                "resistance_percentage": 46.51,
+                "predicted_status": "Susceptible"
+              }
+            ],
+            "antibiotics_predicted_not_useful": [
+              {
+                "antibiotic": "Amikacin",
+                "generic_name": "Amikacin",
+                "antibiotic_class": "Aminoglycosides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Gentamicin",
+                "generic_name": "Gentamicin",
+                "antibiotic_class": "Aminoglycosides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Tobramycin",
+                "generic_name": "Tobramycin",
+                "antibiotic_class": "Aminoglycosides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Amoxicillin-clavulanate",
+                "generic_name": "Amoxicillin + Clavulanic acid",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Ampicillin-sulbactam",
+                "generic_name": "Ampicillin + Sulbactam",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Piperacillin-tazobactam",
+                "generic_name": "Piperacillin + Tazobactam",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Cefazolin",
+                "generic_name": "Cefazolin",
+                "antibiotic_class": "1st-Gen Cephalosporins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Cefazolin (uncomplicated UTI)",
+                "generic_name": "Cefazolin",
+                "antibiotic_class": "1st-Gen Cephalosporins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Cefuroxime (parenteral)",
+                "generic_name": "Cefuroxime (Parenteral)",
+                "antibiotic_class": "2nd-Gen Cephalosporins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Cefuroxime (oral)",
+                "generic_name": "Cefuroxime (Oral)",
+                "antibiotic_class": "2nd-Gen Cephalosporins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Cefoxitin",
+                "generic_name": "Cefoxitin",
+                "antibiotic_class": "Cephamycins (2nd-Gen)",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Cefotaxime",
+                "generic_name": "Cefotaxime",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Ceftazidime",
+                "generic_name": "Ceftazidime",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Ceftriaxone",
+                "generic_name": "Ceftriaxone",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Cefepime",
+                "generic_name": "Cefepime",
+                "antibiotic_class": "4th-Gen Cephalosporins",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Aztreonam",
+                "generic_name": "Aztreonam",
+                "antibiotic_class": "Monobactams",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Ertapenem",
+                "generic_name": "Ertapenem",
+                "antibiotic_class": "Carbapenems",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Imipenem",
+                "generic_name": "Imipenem",
+                "antibiotic_class": "Carbapenems",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Meropenem",
+                "generic_name": "Meropenem",
+                "antibiotic_class": "Carbapenems",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Co-trimoxazole",
+                "generic_name": "Trimethoprim + Sulfamethoxazole",
+                "antibiotic_class": "Folate Pathway Inhibitors",
+                "reason": "Intrinsic resistance per CLSI M100"
+              },
+              {
+                "antibiotic": "Azithromycin",
+                "generic_name": "Azithromycin",
+                "antibiotic_class": "Macrolides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Clindamycin",
+                "generic_name": "Clindamycin",
+                "antibiotic_class": "Lincosamides",
+                "reason": "Intrinsic resistance per CLSI M100"
+              }
+            ],
+            "antibiotics_grouped_by_class": [
+              {
+                "antibiotic_class": "Penicillins",
+                "mean_resistance_percentage": 39.33,
+                "max_resistance_percentage": 46.51,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 2,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Ampicillin",
+                    "generic_name": "Ampicillin",
+                    "antibiotic_class": "Penicillins",
+                    "resistance_probability": 0.4651,
+                    "resistance_percentage": 46.51,
+                    "predicted_status": "Susceptible"
+                  },
+                  {
+                    "antibiotic": "Penicillin G",
+                    "generic_name": "Benzylpenicillin (Penicillin G)",
+                    "antibiotic_class": "Penicillins",
+                    "resistance_probability": 0.3214,
+                    "resistance_percentage": 32.14,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Macrolides",
+                "mean_resistance_percentage": 35.0,
+                "max_resistance_percentage": 35.0,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Erythromycin",
+                    "generic_name": "Erythromycin",
+                    "antibiotic_class": "Macrolides",
+                    "resistance_probability": 0.35,
+                    "resistance_percentage": 35.0,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Fluoroquinolones",
+                "mean_resistance_percentage": 28.52,
+                "max_resistance_percentage": 29.66,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 3,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Ciprofloxacin",
+                    "generic_name": "Ciprofloxacin",
+                    "antibiotic_class": "Fluoroquinolones",
+                    "resistance_probability": 0.2966,
+                    "resistance_percentage": 29.66,
+                    "predicted_status": "Susceptible"
+                  },
+                  {
+                    "antibiotic": "Norfloxacin",
+                    "generic_name": "Norfloxacin",
+                    "antibiotic_class": "Fluoroquinolones",
+                    "resistance_probability": 0.2872,
+                    "resistance_percentage": 28.72,
+                    "predicted_status": "Susceptible"
+                  },
+                  {
+                    "antibiotic": "Levofloxacin",
+                    "generic_name": "Levofloxacin",
+                    "antibiotic_class": "Fluoroquinolones",
+                    "resistance_probability": 0.2718,
+                    "resistance_percentage": 27.18,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Phenicols",
+                "mean_resistance_percentage": 24.82,
+                "max_resistance_percentage": 24.82,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Chloramphenicol",
+                    "generic_name": "Chloramphenicol",
+                    "antibiotic_class": "Phenicols",
+                    "resistance_probability": 0.2482,
+                    "resistance_percentage": 24.82,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Tetracyclines",
+                "mean_resistance_percentage": 16.95,
+                "max_resistance_percentage": 20.81,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 3,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Tetracycline",
+                    "generic_name": "Tetracycline",
+                    "antibiotic_class": "Tetracyclines",
+                    "resistance_probability": 0.2081,
+                    "resistance_percentage": 20.81,
+                    "predicted_status": "Susceptible"
+                  },
+                  {
+                    "antibiotic": "Doxycycline",
+                    "generic_name": "Doxycycline",
+                    "antibiotic_class": "Tetracyclines",
+                    "resistance_probability": 0.1799,
+                    "resistance_percentage": 17.99,
+                    "predicted_status": "Susceptible"
+                  },
+                  {
+                    "antibiotic": "Minocycline",
+                    "generic_name": "Minocycline",
+                    "antibiotic_class": "Tetracyclines",
+                    "resistance_probability": 0.1204,
+                    "resistance_percentage": 12.04,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Ansamycins",
+                "mean_resistance_percentage": 16.32,
+                "max_resistance_percentage": 16.32,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Rifampicin",
+                    "generic_name": "Rifampicin",
+                    "antibiotic_class": "Ansamycins",
+                    "resistance_probability": 0.1632,
+                    "resistance_percentage": 16.32,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Nitrofurans",
+                "mean_resistance_percentage": 14.09,
+                "max_resistance_percentage": 14.09,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Nitrofurantoin",
+                    "generic_name": "Nitrofurantoin",
+                    "antibiotic_class": "Nitrofurans",
+                    "resistance_probability": 0.1409,
+                    "resistance_percentage": 14.09,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Oxazolidinones",
+                "mean_resistance_percentage": 5.8,
+                "max_resistance_percentage": 5.8,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Linezolid",
+                    "generic_name": "Linezolid",
+                    "antibiotic_class": "Oxazolidinones",
+                    "resistance_probability": 0.058,
+                    "resistance_percentage": 5.8,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Phosphonic Acids",
+                "mean_resistance_percentage": 4.33,
+                "max_resistance_percentage": 4.33,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 1,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Fosfomycin",
+                    "generic_name": "Fosfomycin",
+                    "antibiotic_class": "Phosphonic Acids",
+                    "resistance_probability": 0.0433,
+                    "resistance_percentage": 4.33,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              },
+              {
+                "antibiotic_class": "Glycopeptides",
+                "mean_resistance_percentage": 2.66,
+                "max_resistance_percentage": 2.74,
+                "predicted_resistant_count": 0,
+                "applicable_antibiotics_count": 2,
+                "antibiotics": [
+                  {
+                    "antibiotic": "Vancomycin",
+                    "generic_name": "Vancomycin",
+                    "antibiotic_class": "Glycopeptides",
+                    "resistance_probability": 0.0274,
+                    "resistance_percentage": 2.74,
+                    "predicted_status": "Susceptible"
+                  },
+                  {
+                    "antibiotic": "Teicoplanin",
+                    "generic_name": "Teicoplanin",
+                    "antibiotic_class": "Glycopeptides",
+                    "resistance_probability": 0.0257,
+                    "resistance_percentage": 2.57,
+                    "predicted_status": "Susceptible"
+                  }
+                ]
+              }
+            ]
+          },
+          "class_wise_resistance_percentage": [
+            {
+              "antibiotic_class": "Penicillins",
+              "resistance_percentage": 39.33,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 2
+            },
+            {
+              "antibiotic_class": "Macrolides",
+              "resistance_percentage": 35.0,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Fluoroquinolones",
+              "resistance_percentage": 28.52,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 3
+            },
+            {
+              "antibiotic_class": "Phenicols",
+              "resistance_percentage": 24.82,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Tetracyclines",
+              "resistance_percentage": 16.95,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 3
+            },
+            {
+              "antibiotic_class": "Ansamycins",
+              "resistance_percentage": 16.32,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Nitrofurans",
+              "resistance_percentage": 14.09,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Oxazolidinones",
+              "resistance_percentage": 5.8,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Phosphonic Acids",
+              "resistance_percentage": 4.33,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 1
+            },
+            {
+              "antibiotic_class": "Glycopeptides",
+              "resistance_percentage": 2.66,
+              "predicted_resistant_count": 0,
+              "applicable_antibiotics_count": 2
+            }
+          ],
+          "context": {
+            "address_locality_district": "Kumbhari, Solapur",
+            "date_of_admission": "2025-06-02"
+          }
+        },
+        {
+          "bacterial_species": "Other",
+          "organism_metadata": {
+            "selected_species": "Other",
+            "modeled_as": "Other",
+            "limited_data": true,
+            "training_isolate_count": 0,
+            "mdr_tier": "Tier 3 (Operational MDR)",
+            "broad_group": "Other"
+          },
+          "mdr_prediction": {
+            "mdr_probability": 0.1957,
+            "mdr_percentage": 19.57,
+            "predicted_mdr_status": "No",
+            "exploratory_risk_band": "Intermediate"
+          },
+          "antibiotic_resistance_prediction": {
+            "antibiotics_predicted_resistant": [],
+            "antibiotics_predicted_susceptible": [],
+            "antibiotics_predicted_not_useful": [
+              {
+                "antibiotic": "Amikacin",
+                "generic_name": "Amikacin",
+                "antibiotic_class": "Aminoglycosides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Gentamicin",
+                "generic_name": "Gentamicin",
+                "antibiotic_class": "Aminoglycosides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Tobramycin",
+                "generic_name": "Tobramycin",
+                "antibiotic_class": "Aminoglycosides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Ampicillin",
+                "generic_name": "Ampicillin",
+                "antibiotic_class": "Penicillins",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Penicillin G",
+                "generic_name": "Benzylpenicillin (Penicillin G)",
+                "antibiotic_class": "Penicillins",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Amoxicillin-clavulanate",
+                "generic_name": "Amoxicillin + Clavulanic acid",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Ampicillin-sulbactam",
+                "generic_name": "Ampicillin + Sulbactam",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Piperacillin-tazobactam",
+                "generic_name": "Piperacillin + Tazobactam",
+                "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Cefazolin",
+                "generic_name": "Cefazolin",
+                "antibiotic_class": "1st-Gen Cephalosporins",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Cefazolin (uncomplicated UTI)",
+                "generic_name": "Cefazolin",
+                "antibiotic_class": "1st-Gen Cephalosporins",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Cefuroxime (parenteral)",
+                "generic_name": "Cefuroxime (Parenteral)",
+                "antibiotic_class": "2nd-Gen Cephalosporins",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Cefuroxime (oral)",
+                "generic_name": "Cefuroxime (Oral)",
+                "antibiotic_class": "2nd-Gen Cephalosporins",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Cefoxitin",
+                "generic_name": "Cefoxitin",
+                "antibiotic_class": "Cephamycins (2nd-Gen)",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Cefotaxime",
+                "generic_name": "Cefotaxime",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Ceftazidime",
+                "generic_name": "Ceftazidime",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Ceftriaxone",
+                "generic_name": "Ceftriaxone",
+                "antibiotic_class": "3rd-Gen Cephalosporins",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Cefepime",
+                "generic_name": "Cefepime",
+                "antibiotic_class": "4th-Gen Cephalosporins",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Aztreonam",
+                "generic_name": "Aztreonam",
+                "antibiotic_class": "Monobactams",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Ertapenem",
+                "generic_name": "Ertapenem",
+                "antibiotic_class": "Carbapenems",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Imipenem",
+                "generic_name": "Imipenem",
+                "antibiotic_class": "Carbapenems",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Meropenem",
+                "generic_name": "Meropenem",
+                "antibiotic_class": "Carbapenems",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Ciprofloxacin",
+                "generic_name": "Ciprofloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Levofloxacin",
+                "generic_name": "Levofloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Norfloxacin",
+                "generic_name": "Norfloxacin",
+                "antibiotic_class": "Fluoroquinolones",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Co-trimoxazole",
+                "generic_name": "Trimethoprim + Sulfamethoxazole",
+                "antibiotic_class": "Folate Pathway Inhibitors",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Doxycycline",
+                "generic_name": "Doxycycline",
+                "antibiotic_class": "Tetracyclines",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Minocycline",
+                "generic_name": "Minocycline",
+                "antibiotic_class": "Tetracyclines",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Tetracycline",
+                "generic_name": "Tetracycline",
+                "antibiotic_class": "Tetracyclines",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Azithromycin",
+                "generic_name": "Azithromycin",
+                "antibiotic_class": "Macrolides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Erythromycin",
+                "generic_name": "Erythromycin",
+                "antibiotic_class": "Macrolides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Clindamycin",
+                "generic_name": "Clindamycin",
+                "antibiotic_class": "Lincosamides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Chloramphenicol",
+                "generic_name": "Chloramphenicol",
+                "antibiotic_class": "Phenicols",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Vancomycin",
+                "generic_name": "Vancomycin",
+                "antibiotic_class": "Glycopeptides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Teicoplanin",
+                "generic_name": "Teicoplanin",
+                "antibiotic_class": "Glycopeptides",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Linezolid",
+                "generic_name": "Linezolid",
+                "antibiotic_class": "Oxazolidinones",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Rifampicin",
+                "generic_name": "Rifampicin",
+                "antibiotic_class": "Ansamycins",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Nitrofurantoin",
+                "generic_name": "Nitrofurantoin",
+                "antibiotic_class": "Nitrofurans",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              },
+              {
+                "antibiotic": "Fosfomycin",
+                "generic_name": "Fosfomycin",
+                "antibiotic_class": "Phosphonic Acids",
+                "reason": "No CLSI breakpoint / out of organism spectrum"
+              }
+            ],
+            "antibiotics_grouped_by_class": []
+          },
+          "class_wise_resistance_percentage": [],
+          "context": {
+            "address_locality_district": "Kumbhari, Solapur",
+            "date_of_admission": "2025-06-02"
+          }
+        }
+      ]
+    }
+  }
+]

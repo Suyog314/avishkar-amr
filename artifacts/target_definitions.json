@@ -1,0 +1,241 @@
+{
+  "primary_target": "mdr_confirmed_by_ast",
+  "positive_label": "Yes",
+  "negative_label": "No",
+  "mdr_definition_tiers": {
+    "Tier 1": "Magiorakos et al. (2012): Non-susceptible to >=1 agent in >=3 antimicrobial categories",
+    "Tier 2": "Salmonella Typhi & Paratyphi A: Resistant to ampicillin, chloramphenicol, and co-trimoxazole",
+    "Tier 3": "Operational MDR: Non-susceptible to >=1 agent in >=3 CLSI M100 classes tested"
+  },
+  "antibiotic_resistance_target": "Binary resistance (1 = R / I / NS, 0 = S) across CLSI-applicable agents",
+  "antibiotic_classes": [
+    {
+      "antibiotic": "Amikacin",
+      "generic_name": "Amikacin",
+      "antibiotic_class": "Aminoglycosides",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Gentamicin",
+      "generic_name": "Gentamicin",
+      "antibiotic_class": "Aminoglycosides",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Tobramycin",
+      "generic_name": "Tobramycin",
+      "antibiotic_class": "Aminoglycosides",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Ampicillin",
+      "generic_name": "Ampicillin",
+      "antibiotic_class": "Penicillins",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Penicillin G",
+      "generic_name": "Benzylpenicillin (Penicillin G)",
+      "antibiotic_class": "Penicillins",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Amoxicillin-clavulanate",
+      "generic_name": "Amoxicillin + Clavulanic acid",
+      "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Ampicillin-sulbactam",
+      "generic_name": "Ampicillin + Sulbactam",
+      "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Piperacillin-tazobactam",
+      "generic_name": "Piperacillin + Tazobactam",
+      "antibiotic_class": "Beta-lactam / Beta-lactamase Inhibitors",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Cefazolin",
+      "generic_name": "Cefazolin",
+      "antibiotic_class": "1st-Gen Cephalosporins",
+      "site_scope": "systemic"
+    },
+    {
+      "antibiotic": "Cefazolin (uncomplicated UTI)",
+      "generic_name": "Cefazolin",
+      "antibiotic_class": "1st-Gen Cephalosporins",
+      "site_scope": "urinary_only"
+    },
+    {
+      "antibiotic": "Cefuroxime (parenteral)",
+      "generic_name": "Cefuroxime (Parenteral)",
+      "antibiotic_class": "2nd-Gen Cephalosporins",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Cefuroxime (oral)",
+      "generic_name": "Cefuroxime (Oral)",
+      "antibiotic_class": "2nd-Gen Cephalosporins",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Cefoxitin",
+      "generic_name": "Cefoxitin",
+      "antibiotic_class": "Cephamycins (2nd-Gen)",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Cefotaxime",
+      "generic_name": "Cefotaxime",
+      "antibiotic_class": "3rd-Gen Cephalosporins",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Ceftazidime",
+      "generic_name": "Ceftazidime",
+      "antibiotic_class": "3rd-Gen Cephalosporins",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Ceftriaxone",
+      "generic_name": "Ceftriaxone",
+      "antibiotic_class": "3rd-Gen Cephalosporins",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Cefepime",
+      "generic_name": "Cefepime",
+      "antibiotic_class": "4th-Gen Cephalosporins",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Aztreonam",
+      "generic_name": "Aztreonam",
+      "antibiotic_class": "Monobactams",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Ertapenem",
+      "generic_name": "Ertapenem",
+      "antibiotic_class": "Carbapenems",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Imipenem",
+      "generic_name": "Imipenem",
+      "antibiotic_class": "Carbapenems",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Meropenem",
+      "generic_name": "Meropenem",
+      "antibiotic_class": "Carbapenems",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Ciprofloxacin",
+      "generic_name": "Ciprofloxacin",
+      "antibiotic_class": "Fluoroquinolones",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Levofloxacin",
+      "generic_name": "Levofloxacin",
+      "antibiotic_class": "Fluoroquinolones",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Norfloxacin",
+      "generic_name": "Norfloxacin",
+      "antibiotic_class": "Fluoroquinolones",
+      "site_scope": "urinary_only"
+    },
+    {
+      "antibiotic": "Co-trimoxazole",
+      "generic_name": "Trimethoprim + Sulfamethoxazole",
+      "antibiotic_class": "Folate Pathway Inhibitors",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Doxycycline",
+      "generic_name": "Doxycycline",
+      "antibiotic_class": "Tetracyclines",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Minocycline",
+      "generic_name": "Minocycline",
+      "antibiotic_class": "Tetracyclines",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Tetracycline",
+      "generic_name": "Tetracycline",
+      "antibiotic_class": "Tetracyclines",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Azithromycin",
+      "generic_name": "Azithromycin",
+      "antibiotic_class": "Macrolides",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Erythromycin",
+      "generic_name": "Erythromycin",
+      "antibiotic_class": "Macrolides",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Clindamycin",
+      "generic_name": "Clindamycin",
+      "antibiotic_class": "Lincosamides",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Chloramphenicol",
+      "generic_name": "Chloramphenicol",
+      "antibiotic_class": "Phenicols",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Vancomycin",
+      "generic_name": "Vancomycin",
+      "antibiotic_class": "Glycopeptides",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Teicoplanin",
+      "generic_name": "Teicoplanin",
+      "antibiotic_class": "Glycopeptides",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Linezolid",
+      "generic_name": "Linezolid",
+      "antibiotic_class": "Oxazolidinones",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Rifampicin",
+      "generic_name": "Rifampicin",
+      "antibiotic_class": "Ansamycins",
+      "site_scope": "all"
+    },
+    {
+      "antibiotic": "Nitrofurantoin",
+      "generic_name": "Nitrofurantoin",
+      "antibiotic_class": "Nitrofurans",
+      "site_scope": "urinary_only"
+    },
+    {
+      "antibiotic": "Fosfomycin",
+      "generic_name": "Fosfomycin",
+      "antibiotic_class": "Phosphonic Acids",
+      "site_scope": "urinary_only"
+    }
+  ]
+}

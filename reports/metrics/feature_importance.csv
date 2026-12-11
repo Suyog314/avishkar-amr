@@ -1,0 +1,8 @@
+feature,importance,std
+bacterial_species,0.12311,0.00988
+patient_setting,0.02375,0.0058
+clinical_department,0.00916,0.00306
+specimen_type,0.00864,0.00253
+age_decimal_years,0.00704,0.00213
+sex,0.00111,0.00055
+sample_date,0.00023,0.0007

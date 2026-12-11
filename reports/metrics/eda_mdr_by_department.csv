@@ -1,0 +1,14 @@
+clinical_department,total_isolates,mdr_count,non_mdr_count,mdr_proportion,mdr_percentage,ci95_low_pct,ci95_high_pct
+Intensive Care Unit (ICU),1318,734,584,0.5569,55.69,53.0,58.35
+Cardiovascular and Thoracic Surgery (CVTS),474,216,258,0.4557,45.57,41.14,50.07
+Emergency / Casualty,849,370,479,0.4358,43.58,40.28,46.94
+Surgery,1556,606,950,0.3895,38.95,36.55,41.39
+Medicine,2034,772,1262,0.3795,37.95,35.87,40.08
+Obstetrics and Gynaecology (OBGY),956,318,638,0.3326,33.26,30.35,36.31
+Orthopaedics,809,267,542,0.33,33.0,29.85,36.32
+Paediatrics,958,311,647,0.3246,32.46,29.57,35.49
+Psychiatry,132,42,90,0.3182,31.82,24.48,40.18
+Otorhinolaryngology (ENT),316,97,219,0.307,30.7,25.87,35.99
+Dermatology,319,82,237,0.2571,25.71,21.22,30.77
+Ophthalmology,111,27,84,0.2432,24.32,17.29,33.08
+Dental,168,34,134,0.2024,20.24,14.86,26.95

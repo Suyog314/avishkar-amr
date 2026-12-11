@@ -1,0 +1,4 @@
+mdr_tier,total_isolates,mdr_count,non_mdr_count,mdr_proportion,mdr_percentage,ci95_low_pct,ci95_high_pct
+Tier 1 (Magiorakos),8337,3529,4808,0.4233,42.33,41.27,43.39
+Tier 3 (Operational MDR),1472,338,1134,0.2296,22.96,20.89,25.18
+Tier 2 (Typhoidal Salmonella),191,9,182,0.0471,4.71,2.5,8.71

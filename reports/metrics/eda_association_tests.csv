@@ -1,0 +1,12 @@
+variable,test,statistic,dof,p_value,significant_p_lt_0_05,cramers_v,mdr_median_age,non_mdr_median_age
+sex,Chi-square,6.2264,2.0,0.04445745716070063,True,0.025,,
+patient_setting,Chi-square,265.4499,1.0,1.1133211193699143e-59,True,0.1629,,
+clinical_department,Chi-square,285.037,12.0,6.464941790375042e-54,True,0.1688,,
+department_group,Chi-square,228.9695,6.0,1.2704300029081269e-46,True,0.1513,,
+specimen_type,Chi-square,352.6034,11.0,6.817261279699962e-69,True,0.1878,,
+specimen_group,Chi-square,341.9761,7.0,6.427279422542024e-70,True,0.1849,,
+bacterial_species,Chi-square,961.571,37.0,9.376455537111769e-178,True,0.3101,,
+species_group_broad,Chi-square,222.963,3.0,4.593888537941801e-48,True,0.1493,,
+mdr_tier,Chi-square,292.803,2.0,2.6220443438418576e-64,True,0.1711,,
+age_band,Chi-square,59.5559,6.0,5.5398840669652265e-11,True,0.0772,,
+age_decimal_years,Mann-Whitney U,12784541.5,,7.267184328029627e-11,True,,44.0,41.0

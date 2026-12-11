@@ -1,0 +1,140 @@
+{
+  "website_input_fields": {
+    "bacterial_species": {
+      "type": "list[str]",
+      "multi_select": true,
+      "options": [
+        "Escherichia coli",
+        "Klebsiella pneumoniae",
+        "Klebsiella oxytoca",
+        "Enterobacter cloacae complex",
+        "Citrobacter species",
+        "Serratia marcescens",
+        "Proteus mirabilis",
+        "Proteus vulgaris",
+        "Morganella morganii",
+        "Providencia species",
+        "Salmonella Typhi",
+        "Salmonella Paratyphi A",
+        "Salmonella (non-typhoidal)",
+        "Shigella species",
+        "Other Enterobacterales",
+        "Pseudomonas aeruginosa",
+        "Acinetobacter baumannii complex",
+        "Acinetobacter (other species)",
+        "Stenotrophomonas maltophilia",
+        "Burkholderia cepacia complex",
+        "Other non-fermenting Gram-negative bacilli",
+        "Haemophilus influenzae",
+        "Neisseria gonorrhoeae",
+        "Neisseria meningitidis",
+        "Vibrio cholerae",
+        "Campylobacter species",
+        "Aeromonas species",
+        "Other Gram-negative bacteria",
+        "Staphylococcus aureus",
+        "Coagulase-negative staphylococci",
+        "Enterococcus faecalis",
+        "Enterococcus faecium",
+        "Enterococcus (other species)",
+        "Streptococcus pneumoniae",
+        "Beta-haemolytic streptococci (Group A, B, C, G)",
+        "Viridans group streptococci",
+        "Corynebacterium species",
+        "Other Gram-positive bacteria",
+        "Other"
+      ]
+    },
+    "age_years": {
+      "type": "int",
+      "min": 0,
+      "max": 120
+    },
+    "age_months": {
+      "type": "int",
+      "min": 0,
+      "max": 11
+    },
+    "age_days": {
+      "type": "int",
+      "min": 0,
+      "max": 30
+    },
+    "sex": {
+      "type": "str",
+      "options": [
+        "Female",
+        "Male",
+        "Other"
+      ]
+    },
+    "date_of_admission": {
+      "type": "str (YYYY-MM-DD)",
+      "optional": true
+    },
+    "address_locality_district": {
+      "type": "str",
+      "optional": true,
+      "note": "Accepted for audit & future multi-site expansion (Proposal Sec 8)"
+    },
+    "clinical_department": {
+      "type": "str",
+      "options": [
+        "Cardiovascular and Thoracic Surgery (CVTS)",
+        "Dental",
+        "Dermatology",
+        "Emergency / Casualty",
+        "Intensive Care Unit (ICU)",
+        "Medicine",
+        "Obstetrics and Gynaecology (OBGY)",
+        "Ophthalmology",
+        "Orthopaedics",
+        "Otorhinolaryngology (ENT)",
+        "Paediatrics",
+        "Psychiatry",
+        "Surgery"
+      ]
+    },
+    "specimen_type": {
+      "type": "str",
+      "options": [
+        "Blood",
+        "CSF",
+        "Other",
+        "Other sterile fluids",
+        "Pus",
+        "Skin",
+        "Sputum / Respiratory",
+        "Stool",
+        "Urethral swab",
+        "Urine",
+        "Vaginal swab",
+        "Wound"
+      ]
+    },
+    "patient_setting": {
+      "type": "str",
+      "options": [
+        "Inpatient (IPD)",
+        "Outpatient (OPD)"
+      ]
+    }
+  },
+  "model_features": [
+    "bacterial_species",
+    "age_decimal_years",
+    "sex",
+    "clinical_department",
+    "patient_setting",
+    "specimen_type",
+    "sample_date"
+  ],
+  "excluded_leakage_columns": [
+    "study_id",
+    "patient_code",
+    "admission_code",
+    "mdr_confirmed_by_ast",
+    "mdr_target",
+    "practice_record"
+  ]
+}

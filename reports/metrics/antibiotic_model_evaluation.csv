@@ -1,0 +1,39 @@
+antibiotic,generic_name,antibiotic_class,n_train,n_test,test_resistance_rate,test_roc_auc,test_brier,test_accuracy
+Cefazolin,Cefazolin,1st-Gen Cephalosporins,3804,953,0.4407,0.608,0.2408,0.5792
+Cefazolin (uncomplicated UTI),Cefazolin,1st-Gen Cephalosporins,1475,348,0.319,0.597,0.215,0.6523
+Cefuroxime (oral),Cefuroxime (Oral),2nd-Gen Cephalosporins,3932,986,0.4452,0.6263,0.2364,0.6045
+Cefuroxime (parenteral),Cefuroxime (Parenteral),2nd-Gen Cephalosporins,5402,1351,0.4182,0.6127,0.2348,0.6158
+Cefotaxime,Cefotaxime,3rd-Gen Cephalosporins,5206,1304,0.4525,0.667,0.2268,0.6334
+Ceftazidime,Ceftazidime,3rd-Gen Cephalosporins,5796,1446,0.471,0.6455,0.2333,0.6141
+Ceftriaxone,Ceftriaxone,3rd-Gen Cephalosporins,6676,1669,0.4488,0.6558,0.2281,0.6231
+Cefepime,Cefepime,4th-Gen Cephalosporins,5888,1475,0.4027,0.6595,0.2227,0.6332
+Amikacin,Amikacin,Aminoglycosides,5696,1425,0.3207,0.6718,0.2003,0.7018
+Gentamicin,Gentamicin,Aminoglycosides,7166,1790,0.3911,0.6588,0.2193,0.6575
+Tobramycin,Tobramycin,Aminoglycosides,7166,1790,0.3894,0.6442,0.2226,0.6441
+Rifampicin,Rifampicin,Ansamycins,2016,506,0.2549,0.6029,0.1858,0.7391
+Amoxicillin-clavulanate,Amoxicillin + Clavulanic acid,Beta-lactam / Beta-lactamase Inhibitors,3883,964,0.4243,0.6395,0.2318,0.6183
+Ampicillin-sulbactam,Ampicillin + Sulbactam,Beta-lactam / Beta-lactamase Inhibitors,4679,1179,0.4495,0.6554,0.2304,0.62
+Piperacillin-tazobactam,Piperacillin + Tazobactam,Beta-lactam / Beta-lactamase Inhibitors,5696,1425,0.3993,0.6613,0.221,0.6456
+Ertapenem,Ertapenem,Carbapenems,5789,1432,0.2723,0.6476,0.1871,0.7228
+Imipenem,Imipenem,Carbapenems,5696,1425,0.3214,0.677,0.1994,0.7004
+Meropenem,Meropenem,Carbapenems,5696,1425,0.3172,0.6772,0.1974,0.7095
+Cefoxitin,Cefoxitin,Cephamycins (2nd-Gen),5393,1345,0.3747,0.6412,0.2206,0.6491
+Ciprofloxacin,Ciprofloxacin,Fluoroquinolones,7607,1914,0.4592,0.6336,0.2353,0.6003
+Levofloxacin,Levofloxacin,Fluoroquinolones,7978,1999,0.4422,0.6273,0.2353,0.5998
+Norfloxacin,Norfloxacin,Fluoroquinolones,1930,473,0.3615,0.5881,0.2314,0.6047
+Co-trimoxazole,Trimethoprim + Sulfamethoxazole,Folate Pathway Inhibitors,6676,1664,0.4591,0.6501,0.2308,0.61
+Teicoplanin,Teicoplanin,Glycopeptides,441,124,0.1129,0.6156,0.0987,0.8952
+Vancomycin,Vancomycin,Glycopeptides,738,191,0.1152,0.4696,0.1102,0.8848
+Clindamycin,Clindamycin,Lincosamides,1767,432,0.294,0.6169,0.2037,0.6968
+Azithromycin,Azithromycin,Macrolides,1925,482,0.3485,0.6061,0.2216,0.6473
+Erythromycin,Erythromycin,Macrolides,2208,556,0.3903,0.584,0.2358,0.6151
+Aztreonam,Aztreonam,Monobactams,5043,1250,0.3728,0.635,0.2225,0.6456
+Nitrofurantoin,Nitrofurantoin,Nitrofurans,1744,422,0.2915,0.6173,0.2005,0.7156
+Linezolid,Linezolid,Oxazolidinones,2208,556,0.1349,0.6156,0.1143,0.8651
+Ampicillin,Ampicillin,Penicillins,4728,1197,0.4453,0.5924,0.241,0.5748
+Penicillin G,Benzylpenicillin (Penicillin G),Penicillins,2023,523,0.4857,0.549,0.2533,0.5354
+Chloramphenicol,Chloramphenicol,Phenicols,6527,1623,0.3586,0.6402,0.2153,0.6771
+Fosfomycin,Fosfomycin,Phosphonic Acids,1811,438,0.1279,0.5998,0.1123,0.8721
+Doxycycline,Doxycycline,Tetracyclines,6799,1696,0.4033,0.6323,0.2294,0.6433
+Minocycline,Minocycline,Tetracyclines,6768,1697,0.3088,0.6606,0.199,0.7018
+Tetracycline,Tetracycline,Tetracyclines,6811,1707,0.3943,0.6834,0.214,0.6596

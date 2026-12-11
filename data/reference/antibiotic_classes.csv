@@ -1,0 +1,39 @@
+antibiotic,generic_name,antibiotic_class,site_scope,baseline_resistance
+Amikacin,Amikacin,Aminoglycosides,all,low
+Gentamicin,Gentamicin,Aminoglycosides,all,moderate
+Tobramycin,Tobramycin,Aminoglycosides,all,moderate
+Ampicillin,Ampicillin,Penicillins,all,very_high
+Penicillin G,Benzylpenicillin (Penicillin G),Penicillins,all,very_high
+Amoxicillin-clavulanate,Amoxicillin + Clavulanic acid,Beta-lactam / Beta-lactamase Inhibitors,all,high
+Ampicillin-sulbactam,Ampicillin + Sulbactam,Beta-lactam / Beta-lactamase Inhibitors,all,high
+Piperacillin-tazobactam,Piperacillin + Tazobactam,Beta-lactam / Beta-lactamase Inhibitors,all,moderate
+Cefazolin,Cefazolin,1st-Gen Cephalosporins,systemic,high
+Cefazolin (uncomplicated UTI),Cefazolin,1st-Gen Cephalosporins,urinary_only,moderate
+Cefuroxime (parenteral),Cefuroxime (Parenteral),2nd-Gen Cephalosporins,all,high
+Cefuroxime (oral),Cefuroxime (Oral),2nd-Gen Cephalosporins,all,high
+Cefoxitin,Cefoxitin,Cephamycins (2nd-Gen),all,moderate
+Cefotaxime,Cefotaxime,3rd-Gen Cephalosporins,all,high
+Ceftazidime,Ceftazidime,3rd-Gen Cephalosporins,all,high
+Ceftriaxone,Ceftriaxone,3rd-Gen Cephalosporins,all,high
+Cefepime,Cefepime,4th-Gen Cephalosporins,all,moderate
+Aztreonam,Aztreonam,Monobactams,all,moderate
+Ertapenem,Ertapenem,Carbapenems,all,low
+Imipenem,Imipenem,Carbapenems,all,low
+Meropenem,Meropenem,Carbapenems,all,low
+Ciprofloxacin,Ciprofloxacin,Fluoroquinolones,all,high
+Levofloxacin,Levofloxacin,Fluoroquinolones,all,high
+Norfloxacin,Norfloxacin,Fluoroquinolones,urinary_only,high
+Co-trimoxazole,Trimethoprim + Sulfamethoxazole,Folate Pathway Inhibitors,all,high
+Doxycycline,Doxycycline,Tetracyclines,all,moderate
+Minocycline,Minocycline,Tetracyclines,all,low
+Tetracycline,Tetracycline,Tetracyclines,all,moderate
+Azithromycin,Azithromycin,Macrolides,all,moderate
+Erythromycin,Erythromycin,Macrolides,all,high
+Clindamycin,Clindamycin,Lincosamides,all,moderate
+Chloramphenicol,Chloramphenicol,Phenicols,all,moderate
+Vancomycin,Vancomycin,Glycopeptides,all,very_low
+Teicoplanin,Teicoplanin,Glycopeptides,all,very_low
+Linezolid,Linezolid,Oxazolidinones,all,very_low
+Rifampicin,Rifampicin,Ansamycins,all,low
+Nitrofurantoin,Nitrofurantoin,Nitrofurans,urinary_only,low
+Fosfomycin,Fosfomycin,Phosphonic Acids,urinary_only,very_low
