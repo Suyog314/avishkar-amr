@@ -110,6 +110,13 @@ export interface BackendMetadata {
   clsi_edition: string;
   total_clean_isolates: number;
   disclaimer: string;
+  test_metrics?: {
+    roc_auc: number;
+    pr_auc: number;
+    brier_score: number;
+    calibration_slope: number;
+    n_samples: number;
+  } | null;
   species_grouped: Record<string, string[]>;
   species_options: string[];
   form_options: {

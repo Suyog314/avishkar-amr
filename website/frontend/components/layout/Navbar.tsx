@@ -3,13 +3,24 @@
 import React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Activity, FlaskConical, BarChart3, Home } from "lucide-react";
+import {
+  Activity,
+  BarChart3,
+  FlaskConical,
+  GraduationCap,
+  Home,
+  PlusCircle,
+  Upload,
+} from "lucide-react";
 import { cn } from "@/components/ui/primitives";
 
 const NAV_ITEMS = [
   { href: "/", label: "Overview", icon: Home },
   { href: "/predict", label: "New Prediction", icon: FlaskConical },
   { href: "/results", label: "Results Dashboard", icon: BarChart3 },
+  { href: "/add-result", label: "Add Result", icon: PlusCircle },
+  { href: "/upload-data", label: "Upload Data", icon: Upload },
+  { href: "/learning", label: "Learning", icon: GraduationCap },
 ];
 
 export function Navbar() {
@@ -37,7 +48,7 @@ export function Navbar() {
           </div>
         </Link>
 
-        <nav className="flex items-center gap-1 sm:gap-2">
+        <nav className="flex items-center gap-1 overflow-x-auto sm:gap-2">
           {NAV_ITEMS.map(({ href, label, icon: Icon }) => {
             const active = pathname === href;
             return (

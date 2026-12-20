@@ -78,6 +78,22 @@ export function OverallSummaryCard({ data }: { data: PredictionResponse }) {
           </span>
         </div>
       </div>
+      <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-slate-100 pt-4 text-xs text-slate-700">
+        <span>
+          <strong>Model version:</strong> v{m.model_version}
+        </span>
+        <span>
+          <strong>Data period:</strong> {m.data_period}
+        </span>
+        <span>
+          <strong>Isolates behind this estimate:</strong>{" "}
+          {m.total_training_isolates.toLocaleString()}
+        </span>
+        <span className="w-full text-[11px] text-slate-500">
+          This is a model estimate, not a confirmed diagnosis. Final MDR status must be established by
+          antimicrobial susceptibility testing.
+        </span>
+      </div>
     </Card>
   );
 }
